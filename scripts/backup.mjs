@@ -109,7 +109,7 @@ That regenerates every HTML page from \`scripts/generate.mjs\`.
 
 - Brand: navy \`#122345\`, gold \`#DBAB56\`
 - Email: rasheed@wellesleycollective.com
-- Phone: 239-350-5227
+- Phone: 954-295-1210
 - Calendly: https://calendly.com/rasheed-wellesleycollective/30min
 - Life quote embed key lives in \`scripts/generate.mjs\` (STRIFE_KEY)
 - Zoho web-to-lead markup lives in \`partials/zoho-lead-form.html\`

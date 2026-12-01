@@ -481,8 +481,8 @@ function figurePhoto({ src, alt, caption, root = "", lazy = true }) {
 }
 
 const FIRM_EMAIL = "rasheed@wellesleycollective.com";
-const FIRM_PHONE = "239-350-5227";
-const FIRM_TEL = "+12393505227";
+const FIRM_PHONE = "954-295-1210";
+const FIRM_TEL = "+19542951210";
 const CALENDLY_URL = "https://calendly.com/rasheed-wellesleycollective/30min";
 const RE_SITE = "https://rasheedwellesley.londonfosternaples.com/";
 const TAGLINE = "Insurance · Financial Services · Commercial Financing · Real Estate";
