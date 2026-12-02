@@ -1,45 +1,105 @@
 {
-  "updated": "2026-12-01T03:57:12.627Z",
+  "updated": "2026-12-02T11:52:24.784Z",
   "items": [
     {
-      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
-      "link": "https://www.cnbc.com/2026/11/30/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "source": "CNBC Markets",
-      "date": "2026-11-30T23:57:32.000Z",
-      "summary": "The major averages rose in Monday's trading, aided by tech gains. However, the indexes still posted losses for November, with the S&P 500 off 3% for the month.",
+      "title": "Central Banks Concerned About Global Payments Systems Attacks, Study Shows",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/02/894159.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-02T09:50:54.000Z",
+      "summary": "Central banks are increasingly concerned that sophisticated cyber attacks could take down the world’s main payments systems and inflict serious damage to economies, a report publis",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-02T08:28:24.000Z",
+      "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
       "tags": [
         "rates",
         "business"
       ]
     },
     {
-      "title": "HUD seeks key manufactured housing committee nominees",
-      "link": "https://www.housingwire.com/articles/hud-manufactured-homes-committee/",
+      "title": "Before you scale a lead channel, price the loan, not the lead",
+      "link": "https://www.housingwire.com/articles/price-loan-not-lead/",
       "source": "HousingWire",
-      "date": "2026-11-30T21:12:27.000Z",
-      "summary": "The advisory panel advises on installation standards and HUD Code tied to ROAD permanent chassis removal provisions",
+      "date": "2026-12-02T08:00:00.000Z",
+      "summary": "MBA data shows $11,615 per loan cost and a $30 pretax loss per loan; margins leave little room for hidden channel drag",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Why AI hasn’t lowered your cost per loan",
+      "link": "https://www.housingwire.com/articles/ai-cost-per-loan/",
+      "source": "HousingWire",
+      "date": "2026-12-02T08:00:00.000Z",
+      "summary": "When vetting AI vendors, lenders should ask whether the system evaluates the entire loan file, which policies it applies and who approves what it learns",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Start the conversation: How to position reverse mortgages with today’s homeowners",
+      "link": "https://www.housingwire.com/articles/reverse-mortgages-strategy-2027/",
+      "source": "HousingWire",
+      "date": "2026-12-02T08:00:00.000Z",
+      "summary": "How mortgage originators can overcome misconceptions, recognize consumer interest and prepare to make reverse mortgages part of their 2027 reverse growth strategy",
       "tags": [
         "homeowners",
         "rates"
       ]
     },
     {
-      "title": "New Jersey passes law clarifying treatment of second-lien reverse mortgages",
-      "link": "https://www.housingwire.com/articles/nj-reverse-mortgage-exemption/",
+      "title": "Supply Chain Risks to Watch in 2027: Kaspersky",
+      "link": "https://www.insurancejournal.com/news/national/2026/12/02/894168.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-02T06:14:19.000Z",
+      "summary": "Compromised supply changes became a routine occurrence in 2026 and next year promises more attacks, according to the most recent Kaspersky Security Bulletin. Open-source components",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "UK Watchdog Urges Banks to Prepare for AI-Driven Cryptography Risks",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/02/894071.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-02T06:10:24.000Z",
+      "summary": "Britain’s financial watchdog warned the banking industry on Tuesday to develop contingency plans to protect encryption systems from rapid advances in artificial intelligence, altho",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "House sends sweeping permit reform legislation to Trump’s desk",
+      "link": "https://www.housingwire.com/articles/house-votes-to-pass-baaja/",
       "source": "HousingWire",
-      "date": "2026-11-30T19:02:21.000Z",
-      "summary": "SB 1420, signed Nov. 20, clarifies reverse mortgages are not subject to equal payment schedule requirements",
+      "date": "2026-12-02T00:35:45.000Z",
+      "summary": "BAAJA targets NEPA and NHPA timelines for federally-backed housing projects, and now awaits President Trump's signature",
       "tags": [
         "homeowners",
         "rates"
       ]
     },
     {
-      "title": "Luminate Bank picks up Sammamish Mortgage assets and team",
-      "link": "https://www.housingwire.com/articles/luminate-bank-acquires-sammamish-mortgage/",
+      "title": "NFM Lending picks up Legacy Mutual originators",
+      "link": "https://www.housingwire.com/articles/nfm-lending-picks-up-legacy-mutual-originators/",
       "source": "HousingWire",
-      "date": "2026-11-30T18:30:00.000Z",
-      "summary": "Deal expands bank’s home lending footprint in the Pacific Northwest",
+      "date": "2026-12-01T21:35:51.000Z",
+      "summary": "Staff moves follow Prosperity Bank’s acquisition of Texas Partners Bank",
       "tags": [
         "homeowners",
         "rates",
@@ -47,142 +107,101 @@
       ]
     },
     {
-      "title": "People Moves: Church Mutual Names Dundarawy as Chief Information Officer",
-      "link": "https://www.insurancejournal.com/news/midwest/2026/11/30/893984.htm",
-      "source": "Insurance Journal",
-      "date": "2026-11-30T17:48:27.000Z",
-      "summary": "Church Mutual Insurance Company has named Amr Dundarawy chief information officer. Dundarawy will lead the company’s information technology strategy and operations, advancing techn",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business",
-        "cre"
-      ]
-    },
-    {
-      "title": "Texas Stock Exchange Sets IPO Rules to Challenge NYSE and Nasdaq",
-      "link": "https://www.insurancejournal.com/news/southcentral/2026/11/30/893974.htm",
-      "source": "Insurance Journal",
-      "date": "2026-11-30T17:40:30.000Z",
-      "summary": "The Texas Stock Exchange plans to give companies more freedom to set up super-voting share structures and use stock to finance acquisitions, in an effort to compete with the New Yo",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-      "link": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-      "source": "CNBC Markets",
-      "date": "2026-11-30T17:37:30.000Z",
-      "summary": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source": "Federal Reserve",
+      "date": "2026-12-01T21:00:00.000Z",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s ins",
       "tags": [
         "rates",
         "business"
       ]
     },
     {
-      "title": "This chip stock could grow revenue to $90 billion by 2031. I'm buying it on sale",
-      "link": "https://www.cnbc.com/2026/11/30/this-chip-stock-could-grow-revenue-to-90-billion-by-2031-im-buying-it-on-sale.html",
-      "source": "CNBC Markets",
-      "date": "2026-11-30T16:48:45.000Z",
-      "summary": "The semiconductor sell-off has created a buying opportunity in Marvell Technology, with its ambitious long-term earnings targets and growing exposure to AI infrastructure spending.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "What thousands of cold calls taught me about rate-shocked sellers",
-      "link": "https://www.housingwire.com/articles/rate-lock-sellers-insights/",
+      "title": "Mortgage lenders press FICO to delay new pricing to April",
+      "link": "https://www.housingwire.com/articles/lenders-urge-fico-delay-new-credit-score-pricing/",
       "source": "HousingWire",
-      "date": "2026-11-30T16:40:16.000Z",
-      "summary": "Many homeowners prefer to stay put, even with mobility needs, rather than swap low-rate loans for 7% financing",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "United Fidelity Bank fails amid multifamily loan concentration",
-      "link": "https://www.housingwire.com/articles/united-fidelity-bank-failure/",
-      "source": "HousingWire",
-      "date": "2026-11-30T16:28:50.000Z",
-      "summary": "First Citizens agreed to assume deposits and assets",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business",
-        "cre"
-      ]
-    },
-    {
-      "title": "People Moves: Starr Announces Structure of International and London Leadership Teams; QBE Taps Sumner From WTW as London Client Director",
-      "link": "https://www.insurancejournal.com/news/international/2026/11/30/893941.htm",
-      "source": "Insurance Journal",
-      "date": "2026-11-30T16:18:38.000Z",
-      "summary": "This edition of International People Moves details appointments at Starr and QBE Insurance Group. A summary of these new hires follows here. Starr Announces Structure of Internatio",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Josh Brown highlights two stocks on his list that have weathered the November market storm",
-      "link": "https://www.cnbc.com/2026/11/30/wr-berkley-metlife-stocks-november-selloff.html",
-      "source": "CNBC Markets",
-      "date": "2026-11-30T16:00:02.000Z",
-      "summary": "These names stood out during November’s sell-off. Josh Brown and Sean Russo break down their charts, fundamentals and risk levels.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "People Moves: King Risk Names Wendell CFO",
-      "link": "https://www.insurancejournal.com/news/southeast/2026/11/30/893944.htm",
-      "source": "Insurance Journal",
-      "date": "2026-11-30T15:54:37.000Z",
-      "summary": "King Risk Partners, the Gainesville, Florida-based insurance brokerage, has named Erin Wendell chief financial officer. Wendell has almost 20 years in financial leadership, includi",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business",
-        "cre"
-      ]
-    },
-    {
-      "title": "Los Angeles Faces Life-Threatening Floods in 6-Inch Deluge",
-      "link": "https://www.insurancejournal.com/news/west/2026/11/30/893934.htm",
-      "source": "Insurance Journal",
-      "date": "2026-11-30T15:18:39.000Z",
-      "summary": "Torrential rain is drenching Southern California, raising the risk of life-threatening flash flooding and mudslides and prompting Los Angeles officials to urge residents off roads ",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "NAR links capital gains exclusions to 638,000 missing listings",
-      "link": "https://www.housingwire.com/articles/nar-capital-gains-exclusion/",
-      "source": "HousingWire",
-      "date": "2026-11-30T15:14:28.000Z",
-      "summary": "Proposal would raise exclusions to $500,000 single and $1 million joint, then index to inflation",
+      "date": "2026-12-01T20:28:27.000Z",
+      "summary": "The Mortgage Collaborative is asking FICO to push its new pricing to April 1",
       "tags": [
         "homeowners",
         "rates"
       ]
     },
     {
-      "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more",
-      "link": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
+      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+      "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-01T19:57:38.000Z",
+      "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Why the Black white homeownership gap is growing again",
+      "link": "https://www.housingwire.com/articles/black-white-homeownership-gap/",
+      "source": "HousingWire",
+      "date": "2026-12-01T19:37:57.000Z",
+      "summary": "NAREB SHIBA data shows 44.6% of Black households own homes vs 74.3% of white households, with denials 2.7 times higher",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
       "source": "CNBC Markets",
-      "date": "2026-11-30T13:21:54.000Z",
-      "summary": "Here are Monday's biggest calls on Wall Street.",
+      "date": "2026-12-01T18:37:32.000Z",
+      "summary": "SpaceX and CoreWeave are turning to special purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Year-end is approaching. JPMorgan likes these stocks going into 2027",
+      "link": "https://www.cnbc.com/2026/12/01/year-end-is-approaching-jpmorgan-likes-these-stocks-going-into-2027-.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-01T18:11:18.000Z",
+      "summary": "The Wall Street investment bank shares its equity analysts' top ideas across sectors, including technology, industrials and media.",
+      "tags": [
+        "rates",
+        "business",
+        "cre"
+      ]
+    },
+    {
+      "title": "People Moves: Relation Adds Mascali as Practice Leader, Risk Consulting & Loss Control",
+      "link": "https://www.insurancejournal.com/news/midwest/2026/12/01/894136.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-01T17:26:12.000Z",
+      "summary": "Relation Insurance Services has named Arnold Mascali as practice leader, risk consulting & loss control. Mascali will lead the continued development of Relation’s specialty busines",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Here are Tuesday's biggest analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir, Block, Synchrony & more",
+      "link": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-01T13:26:53.000Z",
+      "summary": "Here are Tuesday's biggest calls on Wall Street.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-01T11:23:18.000Z",
+      "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
       "tags": [
         "rates",
         "business"
@@ -197,17 +216,6 @@
       "tags": [
         "rates",
         "business"
-      ]
-    },
-    {
-      "title": "CCM’s Brady Mullen on how home equity stigma holds back reverse mortgages",
-      "link": "https://www.housingwire.com/articles/brady-mullen-equity-stigma-reverse-mortgages/",
-      "source": "HousingWire",
-      "date": "2026-11-30T11:00:00.000Z",
-      "summary": "The CCM executive discusses his approach to forward LOs and financial advisers",
-      "tags": [
-        "homeowners",
-        "rates"
       ]
     },
     {
@@ -233,28 +241,6 @@
       ]
     },
     {
-      "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
-      "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-      "source": "CNBC Economy",
-      "date": "2026-11-27T21:45:41.000Z",
-      "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-      "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-      "source": "CNBC Finance",
-      "date": "2026-11-27T13:29:43.000Z",
-      "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
       "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
       "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
       "source": "CNBC Finance",
@@ -266,11 +252,22 @@
       ]
     },
     {
-      "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-      "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-      "source": "CNBC Economy",
-      "date": "2026-11-27T06:50:38.000Z",
-      "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year.",
+      "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+      "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+      "source": "CNBC Finance",
+      "date": "2026-11-26T16:00:01.000Z",
+      "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
+      "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+      "source": "CNBC Finance",
+      "date": "2026-11-26T05:36:01.000Z",
+      "summary": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
       "tags": [
         "rates",
         "business"
