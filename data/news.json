@@ -1,15 +1,197 @@
 {
-  "updated": "2026-12-02T11:52:24.784Z",
+  "updated": "2026-12-03T15:56:20.165Z",
   "items": [
     {
-      "title": "Central Banks Concerned About Global Payments Systems Attacks, Study Shows",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/02/894159.htm",
+      "title": "Swiss Financial Regulator Urges Action on Quantum-Safe Encryption",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/03/894391.htm",
       "source": "Insurance Journal",
-      "date": "2026-12-02T09:50:54.000Z",
-      "summary": "Central banks are increasingly concerned that sophisticated cyber attacks could take down the world’s main payments systems and inflict serious damage to economies, a report publis",
+      "date": "2026-12-03T15:16:14.000Z",
+      "summary": "Swiss financial regulator FINMA said on Thursday that it expects cyber risks facing the country’s financial sector to increase, warning that many institutions still lack concrete p",
       "tags": [
         "insurance",
         "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Splitero hits $1B in home equity investments deployed",
+      "link": "https://www.housingwire.com/articles/splitero-1b-hei-deployed/",
+      "source": "HousingWire",
+      "date": "2026-12-03T15:08:12.000Z",
+      "summary": "The HEI provider closed a $299.2 million rated securitization, its third transaction in 12 months",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Global Finance Watchdogs Struggle to Mitigate Growing Cyber Risks, Official Warns",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/03/894381.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-03T15:06:38.000Z",
+      "summary": "Regulators are struggling to keep pace with rapidly evolving cyber and quantum security threats, a senior Financial Stability Board official said on Thursday, as watchdogs step up ",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Chubb Survey Reveals Protection Gaps for Wealthy Americans",
+      "link": "https://www.insurancejournal.com/news/national/2026/12/03/894346.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-03T14:58:43.000Z",
+      "summary": "Affluent North Americans face major protection gaps from emerging risks that could dramatically impact their wealth and valuable collections, according to Chubb. Chubb’s latest “We",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Citi sets 2027 S&P 500 target at 8,300. Here’s why",
+      "link": "https://www.cnbc.com/2026/12/03/citigroup-sp-500-2027-target.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-03T14:50:08.000Z",
+      "summary": "Citigroup strategist Scott Chronert sees the S&P 500 at 8,300 by end-2027, even as AI worries weigh on earnings expectations and valuations.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "source": "CNBC Finance",
+      "date": "2026-12-03T14:40:08.000Z",
+      "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+      "source": "CNBC Finance",
+      "date": "2026-12-03T12:00:01.000Z",
+      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "After a mortgage layoff, give your network more than “keep me in mind”",
+      "link": "https://www.housingwire.com/articles/mortgage-layoff-network-outreach/",
+      "source": "HousingWire",
+      "date": "2026-12-03T08:00:00.000Z",
+      "summary": "A simple forwardable email and a four-box checklist can make your outreach faster and clearer",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Affordable housing is economic infrastructure. Massachusetts should build it that way.",
+      "link": "https://www.housingwire.com/articles/massachusetts-by-right-affordable-housing/",
+      "source": "HousingWire",
+      "date": "2026-12-03T08:00:00.000Z",
+      "summary": "Preapproved modular housing designs and predictable zoning could transform affordable housing production, stabilize housing markets and strengthen local economies",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "European Insurers Will Be Tested on Multiple Fronts in 2027",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/03/894218.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-03T06:10:06.000Z",
+      "summary": "European insurers face both long-standing and emerging risks. Geopolitical risks affect the European insurance sector mainly indirectly. This is because insurance policies typicall",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Is Price Optimization Raising its Head Again? West Virginia Commissioner Says it is",
+      "link": "https://www.insurancejournal.com/news/southeast/2026/12/03/894330.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-03T06:01:33.000Z",
+      "summary": "West Virginia’s insurance commissioner has not shed much light on why, a decade after other states’ regulators took similar action, she recently warned property insurers to refrain",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "FHA sets 2027 loan limits, with HECM cap rising 2.7%",
+      "link": "https://www.housingwire.com/articles/fha-2027-loan-limits-forward-mortgage-hecm/",
+      "source": "HousingWire",
+      "date": "2026-12-02T21:09:19.000Z",
+      "summary": "Agency aligns reverse mortgage ceiling with limits in high-cost areas",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "SmartiFi Home Loans adds proprietary reverse mortgage with hybrid rate feature",
+      "link": "https://www.housingwire.com/articles/choice-blend-hybrid-reverse-mortgage/",
+      "source": "HousingWire",
+      "date": "2026-12-02T20:40:07.000Z",
+      "summary": "Choice Blend pairs a line of credit with 1.5% annual growth for 7 years and a fixed-rate intro period",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "HUD, USDA and VA sign agreement to coordinate housing programs",
+      "link": "https://www.housingwire.com/articles/hud-usda-va-mou-housing/",
+      "source": "HousingWire",
+      "date": "2026-12-02T20:05:46.000Z",
+      "summary": "HUD will lead coordination under the 21st Century ROAD to Housing Act, signed into law in July",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Saluda Grade acquires Homebridge, forms origination and servicing platform",
+      "link": "https://www.housingwire.com/articles/saluda-grade-ajax-homebridge-acquisition/",
+      "source": "HousingWire",
+      "date": "2026-12-02T19:18:39.000Z",
+      "summary": "JPMorgan Chase joined Saluda Grade as a strategic partner in the acquisition",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-02T15:25:52.000Z",
+      "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "This Rubbermaid container maker is outperforming. RBC says shares will double anyway",
+      "link": "https://www.cnbc.com/2026/12/02/newell-brands-has-lost-steam-rbc-says-shares-will-double-anyway.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-02T13:25:06.000Z",
+      "summary": "Newell Brands could more than double thanks to its focus on improved product innovation and pricing, per RBC Capital Markets.",
+      "tags": [
+        "rates",
         "business"
       ]
     },
@@ -20,88 +202,6 @@
       "date": "2026-12-02T08:28:24.000Z",
       "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
       "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Before you scale a lead channel, price the loan, not the lead",
-      "link": "https://www.housingwire.com/articles/price-loan-not-lead/",
-      "source": "HousingWire",
-      "date": "2026-12-02T08:00:00.000Z",
-      "summary": "MBA data shows $11,615 per loan cost and a $30 pretax loss per loan; margins leave little room for hidden channel drag",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Why AI hasn’t lowered your cost per loan",
-      "link": "https://www.housingwire.com/articles/ai-cost-per-loan/",
-      "source": "HousingWire",
-      "date": "2026-12-02T08:00:00.000Z",
-      "summary": "When vetting AI vendors, lenders should ask whether the system evaluates the entire loan file, which policies it applies and who approves what it learns",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Start the conversation: How to position reverse mortgages with today’s homeowners",
-      "link": "https://www.housingwire.com/articles/reverse-mortgages-strategy-2027/",
-      "source": "HousingWire",
-      "date": "2026-12-02T08:00:00.000Z",
-      "summary": "How mortgage originators can overcome misconceptions, recognize consumer interest and prepare to make reverse mortgages part of their 2027 reverse growth strategy",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Supply Chain Risks to Watch in 2027: Kaspersky",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/02/894168.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-02T06:14:19.000Z",
-      "summary": "Compromised supply changes became a routine occurrence in 2026 and next year promises more attacks, according to the most recent Kaspersky Security Bulletin. Open-source components",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "UK Watchdog Urges Banks to Prepare for AI-Driven Cryptography Risks",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/02/894071.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-02T06:10:24.000Z",
-      "summary": "Britain’s financial watchdog warned the banking industry on Tuesday to develop contingency plans to protect encryption systems from rapid advances in artificial intelligence, altho",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "House sends sweeping permit reform legislation to Trump’s desk",
-      "link": "https://www.housingwire.com/articles/house-votes-to-pass-baaja/",
-      "source": "HousingWire",
-      "date": "2026-12-02T00:35:45.000Z",
-      "summary": "BAAJA targets NEPA and NHPA timelines for federally-backed housing projects, and now awaits President Trump's signature",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "NFM Lending picks up Legacy Mutual originators",
-      "link": "https://www.housingwire.com/articles/nfm-lending-picks-up-legacy-mutual-originators/",
-      "source": "HousingWire",
-      "date": "2026-12-01T21:35:51.000Z",
-      "summary": "Staff moves follow Prosperity Bank’s acquisition of Texas Partners Bank",
-      "tags": [
-        "homeowners",
         "rates",
         "business"
       ]
@@ -118,17 +218,6 @@
       ]
     },
     {
-      "title": "Mortgage lenders press FICO to delay new pricing to April",
-      "link": "https://www.housingwire.com/articles/lenders-urge-fico-delay-new-credit-score-pricing/",
-      "source": "HousingWire",
-      "date": "2026-12-01T20:28:27.000Z",
-      "summary": "The Mortgage Collaborative is asking FICO to push its new pricing to April 1",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
       "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
       "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
       "source": "CNBC Economy",
@@ -137,17 +226,6 @@
       "tags": [
         "rates",
         "business"
-      ]
-    },
-    {
-      "title": "Why the Black white homeownership gap is growing again",
-      "link": "https://www.housingwire.com/articles/black-white-homeownership-gap/",
-      "source": "HousingWire",
-      "date": "2026-12-01T19:37:57.000Z",
-      "summary": "NAREB SHIBA data shows 44.6% of Black households own homes vs 74.3% of white households, with denials 2.7 times higher",
-      "tags": [
-        "homeowners",
-        "rates"
       ]
     },
     {
@@ -174,18 +252,6 @@
       ]
     },
     {
-      "title": "People Moves: Relation Adds Mascali as Practice Leader, Risk Consulting & Loss Control",
-      "link": "https://www.insurancejournal.com/news/midwest/2026/12/01/894136.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-01T17:26:12.000Z",
-      "summary": "Relation Insurance Services has named Arnold Mascali as practice leader, risk consulting & loss control. Mascali will lead the continued development of Relation’s specialty busines",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
       "title": "Here are Tuesday's biggest analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir, Block, Synchrony & more",
       "link": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
       "source": "CNBC Markets",
@@ -202,72 +268,6 @@
       "source": "CNBC Economy",
       "date": "2026-12-01T11:23:18.000Z",
       "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-      "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-      "source": "CNBC Economy",
-      "date": "2026-11-30T11:06:32.000Z",
-      "summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "source": "CNBC Economy",
-      "date": "2026-11-30T06:43:14.000Z",
-      "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "source": "CNBC Economy",
-      "date": "2026-11-28T06:00:01.000Z",
-      "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "source": "CNBC Finance",
-      "date": "2026-11-27T13:21:56.000Z",
-      "summary": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-      "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-      "source": "CNBC Finance",
-      "date": "2026-11-26T16:00:01.000Z",
-      "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-      "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-      "source": "CNBC Finance",
-      "date": "2026-11-26T05:36:01.000Z",
-      "summary": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
       "tags": [
         "rates",
         "business"
