@@ -1,34 +1,176 @@
 {
-  "updated": "2026-12-06T21:21:22.256Z",
+  "updated": "2026-12-08T03:02:00.047Z",
   "items": [
     {
-      "title": "Could Nvidia’s drama help the housing market?",
-      "link": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
-      "source": "HousingWire",
-      "date": "2026-12-05T21:55:53.000Z",
-      "summary": "Bond yields have recently been moving in tandem with AI stocks",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Buy these stocks before 2026 ends, Bank of America says",
-      "link": "https://www.cnbc.com/2026/12/05/stocks-to-buy-before-2026-ends.html",
+      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
       "source": "CNBC Markets",
-      "date": "2026-12-05T13:55:45.000Z",
-      "summary": "Bank of America named a slew of stocks that have plenty of upside before the quarter ends.",
+      "date": "2026-12-08T00:09:18.000Z",
+      "summary": "The S&P 500 lost 1% Monday, posting back-to-back declines, as Nvidia came under pressure and Tesla shares dropped.",
       "tags": [
         "rates",
         "business"
       ]
     },
     {
-      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-      "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "title": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike",
+      "link": "https://www.housingwire.com/articles/trump-urges-fed-rate-cut/",
+      "source": "HousingWire",
+      "date": "2026-12-07T21:27:39.000Z",
+      "summary": "Markets are predicting a 25 basis point hike following the Fed's Wednesday meeting",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "source": "CNBC Finance",
+      "date": "2026-12-07T20:42:19.000Z",
+      "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "UMH Properties launches manufactured home loan subsidiary",
+      "link": "https://www.housingwire.com/articles/umh-manufactured-home-loans/",
+      "source": "HousingWire",
+      "date": "2026-12-07T20:26:04.000Z",
+      "summary": "UMH American Dream is licensed in Florida and Pennsylvania, seeks approvals in 10 more states",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Janus Henderson launches second-lien mortgage platform, closes $245M fund",
+      "link": "https://www.housingwire.com/articles/janus-henderson-second-mortgage-245m-fund/",
+      "source": "HousingWire",
+      "date": "2026-12-07T19:59:30.000Z",
+      "summary": "New fund, backed by Guardian, leans on strategic origination partnerships for second-lien flow",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "A banker’s $25 million lesson on why you must redo the math",
+      "link": "https://www.housingwire.com/articles/scott-cox-troubled-deals/",
+      "source": "HousingWire",
+      "date": "2026-12-07T18:50:03.000Z",
+      "summary": "A new appraisal cut value to $5 million from $35 million, and a tree-removal decision erased another $5 million",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Tennessee’s Nuanced Law on Delivery Drivers and Insurance Takes Effect Jan. 1",
+      "link": "https://www.insurancejournal.com/news/southeast/2026/12/07/894830.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-07T17:13:53.000Z",
+      "summary": "Grubhub, DoorDash, Uber Eats and other delivery firms—and their drivers—will need to make sure they have adequate insurance coverage under a wide-ranging Tennessee law approved ear",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "FACTBOX-US Companies Reporting Cyber Incidents This Year",
+      "link": "https://www.insurancejournal.com/news/national/2026/12/07/894835.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-07T17:11:18.000Z",
+      "summary": "Companies worldwide are grappling with a surge in AI-driven cyberattacks and ransomware that steal sensitive data and disrupt operations. The White House in July said it was launch",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Oklahoma Insurance Department Issues Guidance After Severe Storms",
+      "link": "https://www.insurancejournal.com/news/southcentral/2026/12/07/894832.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-07T17:02:11.000Z",
+      "summary": "The Oklahoma Insurance Department (OID) is sharing guidance for consumers after a severe storm affected parts of the state on Dec. 5. Oklahoma City residents reported hail stones r",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "'Grand Theft Auto VI' unlikely to derail Roblox recovery, Bank of America says",
+      "link": "https://www.cnbc.com/2026/12/07/grand-theft-auto-vi-unlikely-to-derail-roblox-recovery-bank-of-america-says-.html",
       "source": "CNBC Markets",
-      "date": "2026-12-04T21:42:58.000Z",
-      "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
+      "date": "2026-12-07T16:37:46.000Z",
+      "summary": "Roblox shares have surged lately, and the debut of GTA VI has done little to disrupt the momentum, according to Bank of America.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Michigan Dam Safety Reforms Sent to Gov. Whitmer for Signature",
+      "link": "https://www.insurancejournal.com/news/midwest/2026/12/07/894807.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-07T16:24:18.000Z",
+      "summary": "More than six years after dam failures in mid-Michigan displaced more than 10,000 people and caused millions of dollars in damage, the state is poised to adopt new dam safety stand",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "AM Best Upgrades Credit Ratings of AIG P/C Subsidiaries",
+      "link": "https://www.insurancejournal.com/news/national/2026/12/07/894792.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-07T15:41:12.000Z",
+      "summary": "Analysts at AM Best report they have upgraded the Financial Strength Rating (FSR) to A+ (Superior) from A (Excellent) and the Long-Term Issuer Credit Ratings (Long-Term ICR) to “aa",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Standard Chartered Suffers Extended Online Outage After Cyberattacks",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/07/894799.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-07T15:38:25.000Z",
+      "summary": "Standard Chartered Plc suspended online retail banking across markets in Asia and Africa over the weekend because of attempted cyberattacks that raised concerns among some executiv",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business",
+        "cre"
+      ]
+    },
+    {
+      "title": "Audi Board Backs $4 Billion Georgia Plant to Skirt US Tariffs",
+      "link": "https://www.insurancejournal.com/news/southeast/2026/12/07/894791.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-07T15:18:01.000Z",
+      "summary": "Audi’s supervisory board unanimously backed plans for a $4 billion factory in Georgia, clearing a key hurdle in the luxury-car brand’s push to reduce its exposure to US trade tarif",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "This tech stock could benefit as bitcoin industry races to upgrade its encryption, says Susquehanna",
+      "link": "https://www.cnbc.com/2026/12/07/rambus-to-gain-as-crypto-industry-sweats-encryption-says-susquehanna.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-07T15:03:11.000Z",
+      "summary": "Rambus offers security solutions that could gain traction as concerns over potential threats posed by quantum computing continue to grow, per Susquehanna.",
       "tags": [
         "rates",
         "business"
@@ -46,135 +188,6 @@
       ]
     },
     {
-      "title": "AOC reboots a $300B bill to fund a federal public housing authority",
-      "link": "https://www.housingwire.com/articles/homes-act-hud-authority/",
-      "source": "HousingWire",
-      "date": "2026-12-04T21:10:02.000Z",
-      "summary": "The Homes Act would authorizes $30 billion annually for FY 2027–2037 to build, acquire and preserve affordable housing",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "New federal housing agreement cheered, but trade groups want GSEs at the table",
-      "link": "https://www.housingwire.com/articles/hud-usda-va-mou-trade-groups-gse-coordination/",
-      "source": "HousingWire",
-      "date": "2026-12-04T20:51:50.000Z",
-      "summary": "MOU signed earlier this week targets improved housing affordability across FHA, VA and USDA lending programs",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
-      "link": "https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-04T20:13:14.000Z",
-      "summary": "Cybersecurity ETFs are a standout for options traders as the greater tech sector slides.",
-      "tags": [
-        "rates",
-        "business",
-        "insurance"
-      ]
-    },
-    {
-      "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
-      "link": "https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-04T20:07:45.000Z",
-      "summary": "The chipmakers at the heart of AI are fueling nearly 40% of S&P profit growth. Why that could be a problem.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "link": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-04T19:28:52.000Z",
-      "summary": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Negative jobs report won’t stop the Fed from hiking rates",
-      "link": "https://www.housingwire.com/articles/november-jobs-report-fed/",
-      "source": "HousingWire",
-      "date": "2026-12-04T17:48:16.000Z",
-      "summary": "The labor data that matters is still trending in a way that supports a hike next week",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "BTIG: Mortgage lenders to face rate pressure but solid credit in 2027",
-      "link": "https://www.housingwire.com/articles/btig-2027-mortgage-outlook-rates-credit-servicing/",
-      "source": "HousingWire",
-      "date": "2026-12-04T17:03:13.000Z",
-      "summary": "Analysts expect $1.9T in 2027 originations, stable credit and servicing-driven earnings",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Wisconsin Insurance Commissioner Houdek Stepping Down",
-      "link": "https://www.insurancejournal.com/news/midwest/2026/12/04/894683.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-04T16:55:01.000Z",
-      "summary": "Wisconsin Insurance Commissioner Nathan Houdek is stepping down from his role effective Friday, Dec. 4, Governor Tony Evers announced. Houdek joined the Office of the Commissioner ",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business",
-        "cre"
-      ]
-    },
-    {
-      "title": "Kansas Man Sentenced to Probation for Insurance Fraud",
-      "link": "https://www.insurancejournal.com/news/midwest/2026/12/04/894679.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-04T16:38:01.000Z",
-      "summary": "A Kansas man has been sentenced to 18 months of probation for committing insurance fraud, Insurance Commissioner Vicki Schmidt announced. Randall Moore, aged 26, pleaded guilty on ",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Moura to Step Down as President of Narragansett Bay Insurance at Year’s End",
-      "link": "https://www.insurancejournal.com/news/east/2026/12/04/894669.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-04T16:01:55.000Z",
-      "summary": "Heritage Insurance Holdings, Inc., parent of Narragansett Bay Insurance Co. (NBIC), announced that Timothy Moura, president of NBIC, will depart the company at the end of the year.",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Georgia’s ‘Strongest Insurance Bill’ Kicks in Jan. 1 With Changes on Images, Claims",
-      "link": "https://www.insurancejournal.com/news/southeast/2026/12/04/894665.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-04T15:55:00.000Z",
-      "summary": "Georgia House Bill 1344, described by its sponsor as “the strongest insurance legislation in the country,” goes into effect Jan. 1, bringing some significant changes to claims hand",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
       "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
       "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
       "source": "CNBC Economy",
@@ -186,46 +199,11 @@
       ]
     },
     {
-      "title": "November payrolls dipped, what it means for the Fed next week",
-      "link": "https://www.housingwire.com/articles/november-payrolls-fall-6000/",
-      "source": "HousingWire",
-      "date": "2026-12-04T15:48:25.000Z",
-      "summary": "Construction added 8,000 jobs, but residential construction lost 3,700 positions in November",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Markets/Coverages: Howden Offers Critical Infrastructure Cover for War Exclusion Gaps",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/04/894652.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-04T15:11:53.000Z",
-      "summary": "Howden, the London-based insurance broker, announced the launch of specialist insurance wording designed to address potential gaps in conventional war and political violence cover ",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
       "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
       "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
       "source": "CNBC Economy",
       "date": "2026-12-04T13:57:27.000Z",
       "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback",
-      "link": "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-04T12:35:04.000Z",
-      "summary": "Ford Motor has struggled over the past year, but the stock could rally now as its energy subsidiary grows, the investment bank says.",
       "tags": [
         "rates",
         "business"
@@ -271,6 +249,28 @@
       "source": "CNBC Finance",
       "date": "2026-12-03T20:04:53.000Z",
       "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-02T15:25:52.000Z",
+      "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source": "Federal Reserve",
+      "date": "2026-12-01T21:00:00.000Z",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s ins",
       "tags": [
         "rates",
         "business"
