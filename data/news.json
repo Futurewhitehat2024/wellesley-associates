@@ -1,6 +1,200 @@
 {
-  "updated": "2026-12-10T04:17:10.248Z",
+  "updated": "2026-12-11T06:40:12.742Z",
   "items": [
+    {
+      "title": "Markets/Coverages: Marsh Starts $100M Excess Casualty Facility for Construction Projects; HUB Small Business Is Launched",
+      "link": "https://www.insurancejournal.com/news/national/2026/12/11/895407.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-11T06:09:29.000Z",
+      "summary": "Marsh announced the launch of XSellence One Construction (CX1), a new project-specific excess casualty facility providing U.S. construction clients with a single, streamlined block",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Florida Cat Fund as ‘Buffer Layer’ Idea Gets Mixed Reactions at Chamber Summit",
+      "link": "https://www.insurancejournal.com/news/southeast/2026/12/11/895437.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-11T06:02:38.000Z",
+      "summary": "At the Florida Chamber of Commerce’s Annual Insurance Summit in Orlando on Thursday, there was little discussion about Governor-elect Byron Donald’s plan for the Florida Hurricane ",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Viewpoint: California’s New Insurance Privacy Law and a To-Do List for Insurers, Producers",
+      "link": "https://www.insurancejournal.com/news/west/2026/12/11/895049.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-11T06:00:59.000Z",
+      "summary": "For most of the past decade, California insurers and agencies have had less reason than businesses in many other industries to worry about the California Consumer Privacy Act. Pers",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Nonprofit Clean Energy Reinsurer GreenieRE Obtains First AM Best Ratings",
+      "link": "https://www.insurancejournal.com/news/east/2026/12/11/895336.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-11T06:00:47.000Z",
+      "summary": "A nonprofit reinsurer focused on clean energy and climate technology risks has received its first AM Best ratings. AM Best has assigned a Financial Strength Rating of A- (Excellent",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-11T00:16:09.000Z",
+      "summary": "Stocks were rocked on Thursday as anxiety over the AI trade and data showing stubborn inflation dragged the Dow Industrials down by nearly 1,600 points.",
+      "tags": [
+        "rates",
+        "business",
+        "cre"
+      ]
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-10T22:57:36.000Z",
+      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Younger homebuyers are piling into smaller markets like Baton Rouge, Omaha",
+      "link": "https://www.housingwire.com/articles/baton-rouge-under-25-homebuyers/",
+      "source": "HousingWire",
+      "date": "2026-12-10T22:05:01.000Z",
+      "summary": "Mortgage Research Network identified metros where under-25 buyers are prevalent, with HousingWire Data offering context on current market conditions",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Hayden Homes donations include funding for skilled trades training",
+      "link": "https://www.housingwire.com/articles/hayden-homes-donations-nonprofits/",
+      "source": "HousingWire",
+      "date": "2026-12-10T21:22:15.000Z",
+      "summary": "The donations, made to two dozen-plus nonprofits, will fund housing, food security and skilled-trades training",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Bank regulators finalize Basel III capital rules, reshape incentives for mortgages",
+      "link": "https://www.housingwire.com/articles/regulators-capital-rules-mortgages/",
+      "source": "HousingWire",
+      "date": "2026-12-10T19:55:28.000Z",
+      "summary": "Final rule cuts capital reserves by tens of billions while revising mortgage and MSR risk weights",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-10T19:51:51.000Z",
+      "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
+      "link": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-10T19:01:16.000Z",
+      "summary": "Investor Todd Gordon is betting on Cloudflare to benefit from growing cybersecurity threats and the rise of AI agents.",
+      "tags": [
+        "rates",
+        "business",
+        "insurance"
+      ]
+    },
+    {
+      "title": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
+      "link": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-10T18:23:13.000Z",
+      "summary": "Here are Thursday's biggest calls on Wall Street.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
+      "link": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-10T18:15:30.000Z",
+      "summary": "Near-term financing concerns have eased but signals on future funding are likely to drive the stock more than fundamentals",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "CrossCountry Mortgage launches Easy Activate HELOC program",
+      "link": "https://www.housingwire.com/articles/crosscountry-easy-activate-heloc/",
+      "source": "HousingWire",
+      "date": "2026-12-10T17:39:11.000Z",
+      "summary": "Easy Activate uses first-mortgage documentation and requires a $25,000 initial draw",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’",
+      "link": "https://www.cnbc.com/2026/12/10/anthropic-gets-two-more-wall-street-endorsements-multi-year-upside.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-10T17:00:54.000Z",
+      "summary": "Anthropic is likely to see significant upside as it rides AI-related tailwinds, per two Wall Street analysts.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+      "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-10T16:51:27.000Z",
+      "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "source": "Federal Reserve",
+      "date": "2026-12-10T16:45:00.000Z",
+      "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
     {
       "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
       "link": "https://www.cnbc.com/2026/12/09/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
@@ -70,206 +264,11 @@
       ]
     },
     {
-      "title": "Social housing momentum grows, California makes another run",
-      "link": "https://www.housingwire.com/articles/social-housing-momentum-california/",
-      "source": "HousingWire",
-      "date": "2026-12-09T21:12:23.000Z",
-      "summary": "Newsom vetoed a 2023 version over budget concerns, while a state social housing study is due by Dec. 31",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Homebuilders want fewer bets, Weslynn is one they still circled",
-      "link": "https://www.housingwire.com/articles/austin-new-home-weslynn/",
-      "source": "HousingWire",
-      "date": "2026-12-09T20:44:36.000Z",
-      "summary": "Acres tracked 54 nearby communities and found premium slowdowns, yet RTX says it drew 18 LOIs for 25-lot positions",
-      "tags": [
-        "homeowners",
-        "rates",
-        "insurance"
-      ]
-    },
-    {
-      "title": "Higher rates continue to hit housing, but the bleeding has stopped for now",
-      "link": "https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/",
-      "source": "HousingWire",
-      "date": "2026-12-09T19:50:09.000Z",
-      "summary": "Rates jumped, prompting existing home sales to drop fast in November",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Fed raises rates with mortgage costs expected to stay above 7%",
-      "link": "https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/",
-      "source": "HousingWire",
-      "date": "2026-12-09T19:01:30.000Z",
-      "summary": "Hot inflation and a softening labor market point to at least two more hikes in 2027",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "source": "Federal Reserve",
       "date": "2026-12-09T19:00:00.000Z",
       "summary": "Federal Reserve issues FOMC statement",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "source": "Federal Reserve",
-      "date": "2026-12-09T19:00:00.000Z",
-      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Subordinate liens on 2023 FHA loans drop to $759M",
-      "link": "https://www.housingwire.com/articles/subordinate-liens-on-2023-fha-loans-drop-to-759m/",
-      "source": "HousingWire",
-      "date": "2026-12-09T18:46:44.000Z",
-      "summary": "Benutech counts nearly 71,000 liens of $20,000 or less behind more than 432,000 active loans from the 2023 FHA vintage",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "AARP says top senior-friendly communities are struggling with housing costs, access",
-      "link": "https://www.housingwire.com/articles/top-livability-high-housing-costs/",
-      "source": "HousingWire",
-      "date": "2026-12-09T18:33:06.000Z",
-      "summary": "HousingWire Data uncovered a trend of muted demand signals across these 100 markets",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-      "source": "CNBC Economy",
-      "date": "2026-12-09T17:41:15.000Z",
-      "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Existing home sales slid again in November, here is what NAR data shows",
-      "link": "https://www.housingwire.com/articles/existing-home-sales-november-fall/",
-      "source": "HousingWire",
-      "date": "2026-12-09T17:39:39.000Z",
-      "summary": "Sales fell to a 3.49 million annual rate, the lowest since July 2010, while inventory rose 4.2% year over year",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Alger’s Dan Chung is long AI despite sell-off. What he’s betting on in 2027",
-      "link": "https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-09T17:00:01.000Z",
-      "summary": "Alger CEO Dan Chung remains bullish on AI after the sell-off, highlighting Anthropic, TSMC, cybersecurity and other long-term opportunities.",
-      "tags": [
-        "rates",
-        "business",
-        "insurance"
-      ]
-    },
-    {
-      "title": "Cyber Insurance Prices Stabilize (for the Most Part) as AI-Related Cyber Threats Rise",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/09/895123.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-09T16:55:26.000Z",
-      "summary": "The global cyber insurance sector is showing increasing signs of stability – a trend that is supported by selective underwriting, robust reserving practices, and adequate reinsuran",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Method and Attune Unite as EverPeak",
-      "link": "https://www.insurancejournal.com/news/midwest/2026/12/09/895158.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-09T16:49:14.000Z",
-      "summary": "Method Insurance and Attune Insurance today are uniting with EverPeak under a single new brand called EverPeak Insurance. the companies announced. The integration brings together A",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
-      "link": "https://www.cnbc.com/2026/12/09/buy-this-early-mover-in-post-quantum-security-says-deutsche-bank.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-09T16:02:33.000Z",
-      "summary": "Lattice Semiconductor is likely to gain ground as advancements in quantum computing spark calls for more sophisticated security solutions, per Deutsche Bank.",
-      "tags": [
-        "rates",
-        "business",
-        "insurance"
-      ]
-    },
-    {
-      "title": "Bill Reintroduced to Reform, Extend NFIP as Expiration Clock Ticks",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/09/895124.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-09T15:18:36.000Z",
-      "summary": "Five senators said they have reintroduced a bill to reauthorize the National Flood Insurance Program and extend it for five years instead of the typical practice of renewing the go",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "New York Has New Rules for Starting Workers’ Comp Medical Payments Without Liability",
-      "link": "https://www.insurancejournal.com/news/east/2026/12/09/895127.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-09T14:59:06.000Z",
-      "summary": "Starting January 1, 2027, workers’ compensation payers in New York may pay for medical care and treatment without prejudice and without admitting liability for up to one year, even",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-      "source": "CNBC Finance",
-      "date": "2026-12-09T14:35:28.000Z",
-      "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Here are Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citigroup, GE Aerospace & more",
-      "link": "https://www.cnbc.com/2026/12/09/biggest-street-analyst-calls-wednesday-like-nvidia.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-09T13:47:54.000Z",
-      "summary": "Here are Wednesday's biggest calls on Wall Street.",
       "tags": [
         "rates",
         "business"
