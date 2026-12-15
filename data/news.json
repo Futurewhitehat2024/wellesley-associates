@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T04:27:37.701Z",
+  "updated": "2026-12-15T10:52:31.950Z",
   "items": [
     {
-      "title": "Maryland Declares Emergency as Cyberattacks Target Government Agencies",
-      "link": "https://www.insurancejournal.com/news/east/2026/12/13/895642.htm",
+      "title": "Your Business Did Everything Right. Your Neighbor Didn’t.",
+      "link": "https://www.insurancejournal.com/perspectives/risk-insurance-education-alliance/your-business-did-everything-right-your-neighbor-didnt.htm",
       "source": "Insurance Journal",
-      "date": "2026-12-14T00:27:44.000Z",
-      "summary": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in states across the U.S. over the past week",
+      "date": "2026-12-15T10:00:16.000Z",
+      "summary": "How a neighbor’s pollution can become your liability, and what agents and insureds can do about it. Imagine a business owner who follows every rule, stores materials safely and nev",
       "tags": [
         "insurance",
         "homeowners",
@@ -14,26 +14,211 @@
       ]
     },
     {
-      "title": "Trump Signs Spending Bill to Avoid Shutdown; Extends Flood Insurance Program",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/13/895622.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-13T17:57:07.000Z",
-      "summary": "President Donald Trump on Saturday signed a last-minute spending bill to avert a government shutdown. On Dec. 11 the Senate overwhelmingly voted in favor of the bill, which was ear",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Why your 2027 business plan needs more granular housing data",
-      "link": "https://www.housingwire.com/articles/granular-housing-data-2027/",
+      "title": "The Contradiction Tax: Why AI alone cannot fix mortgage lending",
+      "link": "https://www.housingwire.com/articles/contradiction-tax-ai-mortgage-costs/",
       "source": "HousingWire",
-      "date": "2026-12-13T15:08:21.000Z",
-      "summary": "HousingWire Data reveals how inventory, pricing and pending sales vary within a single metro and why those differences matter",
+      "date": "2026-12-15T08:00:00.000Z",
+      "summary": "Redesigning mortgage operations is necessary; establishing which financial facts can be relied upon is essential",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "What investors and realtors still get wrong about DSCR qualification in 2026",
+      "link": "https://www.housingwire.com/articles/dscr-qualification-myths-2026/",
+      "source": "HousingWire",
+      "date": "2026-12-15T08:00:00.000Z",
+      "summary": "Rates near 7.21% and insurance and HOA hurdles can flip DSCR deals, even with strong rent comps",
+      "tags": [
+        "homeowners",
+        "rates",
+        "insurance"
+      ]
+    },
+    {
+      "title": "US P/C Industry Underwriting Gain Jumps to $47.2B Through Q3",
+      "link": "https://www.insurancejournal.com/news/national/2026/12/15/895796.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-15T06:11:36.000Z",
+      "summary": "The U.S. property/casualty insurance industry posted a 33.7% increase in net underwriting profit after nine months in 2026, compared to the same time period in 2025. According to a",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Megafire Risks Growing in Australia as Extreme Heat Accelerates",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/15/895838.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-15T06:10:31.000Z",
+      "summary": "Australia is likely to face longer and more intense wildfires in its most populated regions and escalating threats to human life, infrastructure and crucial industries, according t",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Careful Review of Insurance Policies Needed as AI Risks Evolve: Report",
+      "link": "https://www.insurancejournal.com/news/national/2026/12/15/895703.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-15T06:08:19.000Z",
+      "summary": "New analysis outlines the broad scope of AI losses, both in terms of the legal theories grounding current lawsuits and in the lines of coverage impacted, according to cyber insurer",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Why My Home Communities is expanding despite a Sun Belt slump",
+      "link": "https://www.housingwire.com/articles/why-my-home-communities-is-expanding-despite-a-sun-belt-slump/",
+      "source": "HousingWire",
+      "date": "2026-12-14T22:05:47.000Z",
+      "summary": "My Home Communities CEO Jacob Prather points to land opportunities and a deeper hiring pool amid a housing downturn",
       "tags": [
         "homeowners",
         "rates"
+      ]
+    },
+    {
+      "title": "Geneva Financial merges with Premier Mortgage Resources, keeps brand intact",
+      "link": "https://www.housingwire.com/articles/premier-mortgage-resources-merger-geneva-financial/",
+      "source": "HousingWire",
+      "date": "2026-12-14T21:30:00.000Z",
+      "summary": "Deal creates larger employee-owned retail mortgage platform",
+      "tags": [
+        "homeowners",
+        "rates",
+        "cre"
+      ]
+    },
+    {
+      "title": "How lenders are using residual pay programs to keep LOs happy",
+      "link": "https://www.housingwire.com/articles/mortgage-lo-residual-income-programs/",
+      "source": "HousingWire",
+      "date": "2026-12-14T20:53:58.000Z",
+      "summary": "Companies are linking LO comp to servicing income, loan performance and customer retention",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
+      "link": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-14T20:36:11.000Z",
+      "summary": "The S&P 500 is down 8% in the fourth quarter, but the news isn't all bad for investors.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "How apartment owners can fend off a ‘debt cliff:’ Add more equity",
+      "link": "https://www.housingwire.com/articles/apartment-debt-cliff/",
+      "source": "HousingWire",
+      "date": "2026-12-14T20:35:36.000Z",
+      "summary": "Most maturing apartment loans can refinance, but some deals need fresh equity as higher rates persist",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern",
+      "link": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-14T19:51:28.000Z",
+      "summary": "The tech-heavy Nasdaq-100 index is nearing a technical price chart pattern called a 'death cross.'",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Goldman on how to play defense in this tough market — without paying up for it",
+      "link": "https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-14T19:03:40.000Z",
+      "summary": "Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Hometap’s new API expands access to home equity investments",
+      "link": "https://www.housingwire.com/articles/hometap-api-home-equity-investments/",
+      "source": "HousingWire",
+      "date": "2026-12-14T16:59:19.000Z",
+      "summary": "The integration passes intake data by API and comes as Hometap reports a homeowner pre-qualifies every 3 minutes",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Second-lien home equity withdrawals hit highest level since 2007",
+      "link": "https://www.housingwire.com/articles/second-lien-withdrawals-2007/",
+      "source": "HousingWire",
+      "date": "2026-12-14T16:05:06.000Z",
+      "summary": "Second liens reached $31.1 billion in Q3, with HELOCs and home equity loans making up 56% of withdrawals",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "California regulator flags risks in private listing networks",
+      "link": "https://www.housingwire.com/articles/dre-scrutiny-private-listing-networks/",
+      "source": "HousingWire",
+      "date": "2026-12-14T16:00:00.000Z",
+      "summary": "DRE says licensees must show restricted marketing served the client, and disclose impacts on price and competition",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "source": "CNBC Finance",
+      "date": "2026-12-14T14:31:33.000Z",
+      "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
+      "link": "https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-14T13:53:00.000Z",
+      "summary": "More than half a dozen major banks, including Citi, JPMorgan and Morgan Stanley, initiated coverage of Anthropic this week.",
+      "tags": [
+        "rates",
+        "business",
+        "insurance"
+      ]
+    },
+    {
+      "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
+      "link": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-14T13:51:22.000Z",
+      "summary": "Here are Monday's biggest calls on Wall Street.",
+      "tags": [
+        "rates",
+        "business"
       ]
     },
     {
@@ -48,33 +233,11 @@
       ]
     },
     {
-      "title": "Did a small decline in rates really push housing demand higher last week?",
-      "link": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
-      "source": "HousingWire",
-      "date": "2026-12-12T22:49:27.000Z",
-      "summary": "Weekly pending home sales data hit a three-year high, but take that data in context",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
       "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
       "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
       "source": "CNBC Finance",
       "date": "2026-12-12T18:00:01.000Z",
       "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-      "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-12T16:28:45.000Z",
-      "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
       "tags": [
         "rates",
         "business"
@@ -92,39 +255,6 @@
       ]
     },
     {
-      "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
-      "link": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-12T13:35:11.000Z",
-      "summary": "The S&P 500 finished Friday in the green despite a negative week. Some stocks may be poised for rebounds after all the selling.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Senate bill would shore up Social Security by lifting wage cap, taxing investment income",
-      "link": "https://www.housingwire.com/articles/social-security-secured-improved-act-merkley-high-earner-taxes/",
-      "source": "HousingWire",
-      "date": "2026-12-11T20:51:42.000Z",
-      "summary": "Bill seeks to stop a projected 22% benefit cut in 2032 and extend program solvency for about 50 years",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Quality over quantity: Brokerages raise the bar on agent production",
-      "link": "https://www.housingwire.com/articles/minimum-agent-production-standards/",
-      "source": "HousingWire",
-      "date": "2026-12-11T20:14:51.000Z",
-      "summary": "Firms cite projections under 3.7 million existing home sales in 2027 as they shift to productivity and training",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
       "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
       "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
       "source": "CNBC Finance",
@@ -136,137 +266,11 @@
       ]
     },
     {
-      "title": "Shutdown jeopardy: flood insurance lapse risks many thousands of home sales",
-      "link": "https://www.housingwire.com/articles/nfip-lapse-shutdown-risk/",
-      "source": "HousingWire",
-      "date": "2026-12-11T19:16:25.000Z",
-      "summary": "Trade groups warn that about 1,300 home sales a day involve properties that rely on NFIP insurance",
-      "tags": [
-        "homeowners",
-        "rates",
-        "insurance"
-      ]
-    },
-    {
-      "title": "Cybersecurity stocks have been on a roll amid security fears. But investors are cautious about lofty valuations",
-      "link": "https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-11T18:22:05.000Z",
-      "summary": "The cybersecurity sector has major tailwinds behind it and its stocks are topping the S&P 500.",
-      "tags": [
-        "rates",
-        "business",
-        "insurance"
-      ]
-    },
-    {
-      "title": "What the 10-year Treasury yield is telling us about interest rates in 2027",
-      "link": "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-11T17:00:02.000Z",
-      "summary": "The 10-year Treasury yield could offer important clues about where interest rates and inflation are headed in 2027.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "AM Best Revises Outlook to Positive for Illinois’ Independent Mutual Fire",
-      "link": "https://www.insurancejournal.com/news/midwest/2026/12/11/895576.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-11T16:26:46.000Z",
-      "summary": "AM Best has revised the outlook to positive from stable for the Long-Term Issuer Credit Rating (Long-Term ICR) and affirmed the Financial Strength Rating (FSR) of B++ (Good) and th",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "People Moves: HCI Group Names Cerio, McKenzie to Executive Spots",
-      "link": "https://www.insurancejournal.com/news/southeast/2026/12/11/895560.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-11T16:01:53.000Z",
-      "summary": "Tampa-based HCI Group, which now includes four insurance companies, an insurtech, a claims adjusting firm and a reinsurer, has named two well-known industry veterans to its leaders",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "source": "Federal Reserve",
       "date": "2026-12-11T16:00:00.000Z",
       "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "IBM's big quantum leap is taking shape, and could occur quicker than imagined",
-      "link": "https://www.cnbc.com/2026/12/11/ibms-big-quantum-leap-is-taking-shape-and-could-occur-quicker-than-imagined.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-11T15:31:02.000Z",
-      "summary": "Wall Street came away with a constructive financial framework following IBM's investor day, but the company still needs execute its plans.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Congressman Intros NFIP Solvency Act, Would Kick Out Homes With Repeat Losses",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/11/895544.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-11T15:17:01.000Z",
-      "summary": "Rep. Troy Downing introduced the NFIP Solvency Act to address the financial stability of the National Flood Insurance Program (NFIP). The legislation (HR 11315) introduced Dec. 10 ",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "source": "CNBC Economy",
-      "date": "2026-12-10T22:57:36.000Z",
-      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-      "source": "CNBC Economy",
-      "date": "2026-12-10T19:51:51.000Z",
-      "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-      "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-      "source": "CNBC Economy",
-      "date": "2026-12-10T16:51:27.000Z",
-      "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "source": "Federal Reserve",
-      "date": "2026-12-10T16:45:00.000Z",
-      "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "tags": [
         "rates",
         "business"
