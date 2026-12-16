@@ -1,12 +1,58 @@
 {
-  "updated": "2026-12-16T06:39:06.140Z",
+  "updated": "2026-12-16T21:49:00.156Z",
   "items": [
     {
-      "title": "Mazda Recalls More Than 142,000 US Vehicles Over Takata Air Bag Rupture Risk",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/16/895990.htm",
+      "title": "Columbus discovers air rights in Ohio market zoning overhaul",
+      "link": "https://www.housingwire.com/articles/columbus-ohio-zoning-overhaul/",
+      "source": "HousingWire",
+      "date": "2026-12-16T21:00:52.000Z",
+      "summary": "New rules start Jan. 13, with no parking minimums in mixed-use districts and extra height for affordable housing",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Matic’s home insurance outlook shows premium growth slowing in 2027",
+      "link": "https://www.housingwire.com/articles/2027-home-insurance-outlook/",
+      "source": "HousingWire",
+      "date": "2026-12-16T20:16:06.000Z",
+      "summary": "Only 5 states had double-digit increases in 2026, down from 17 states in 2025, led by Nevada at 13.6%",
+      "tags": [
+        "homeowners",
+        "rates",
+        "insurance"
+      ]
+    },
+    {
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "source": "CNBC Finance",
+      "date": "2026-12-16T19:37:50.000Z",
+      "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "tags": [
+        "rates",
+        "business",
+        "insurance"
+      ]
+    },
+    {
+      "title": "AD Mortgage survey shows originators are bullish on 2027 business expectations",
+      "link": "https://www.housingwire.com/articles/ad-mortgage-sentiment-index/",
+      "source": "HousingWire",
+      "date": "2026-12-16T19:10:55.000Z",
+      "summary": "Survey of 600 pros finds 70.6% expect 2027 origination volume to rise",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Third Wave Insurance Services Acquires Texas’ TIA Group",
+      "link": "https://www.insurancejournal.com/news/southcentral/2026/12/16/896158.htm",
       "source": "Insurance Journal",
-      "date": "2026-12-16T06:08:34.000Z",
-      "summary": "Mazda is recalling 142,024 US vehicles as some Takata front passenger air bag inflators installed as replacement parts under an earlier recall may rupture, the National Highway Tra",
+      "date": "2026-12-16T17:14:48.000Z",
+      "summary": "Third Wave Insurance Services, through its operating subsidiary, Palmer & Cay, has acquired TIA Group Insurance Agency, an independent insurance brokerage firm based in San Antonio",
       "tags": [
         "insurance",
         "homeowners",
@@ -14,11 +60,11 @@
       ]
     },
     {
-      "title": "Human Involvement, Transparency and Privacy Concerns Aired at AI in Insurance Workshop",
-      "link": "https://www.insurancejournal.com/news/west/2026/12/16/896010.htm",
+      "title": "Inszone Acquires Missouri’s Webb Insurance",
+      "link": "https://www.insurancejournal.com/news/midwest/2026/12/16/896154.htm",
       "source": "Insurance Journal",
-      "date": "2026-12-16T06:00:41.000Z",
-      "summary": "Having human involvement, ensuring transparency and keeping personal information safe were among the top concerns over artificial intelligence in insurance expressed by people atte",
+      "date": "2026-12-16T17:12:12.000Z",
+      "summary": "Inszone Insurance Services has acquired Webb Insurance, expanding the brokerage firm’sMissouri presence into the greater St. Louis market and welcoming a full-service independent a",
       "tags": [
         "insurance",
         "homeowners",
@@ -26,11 +72,36 @@
       ]
     },
     {
-      "title": "Regulators Tell Congress Consumers’ Money Is Safe Amid Rising Cyber Risks",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/16/895980.htm",
+      "title": "Heritage Sees Rate Increases Around the US but Decreases of 4%-9% in Florida",
+      "link": "https://www.insurancejournal.com/news/southeast/2026/12/16/896127.htm",
       "source": "Insurance Journal",
-      "date": "2026-12-16T06:00:37.000Z",
-      "summary": "Americans’ money is safe despite surging cyber risks posed by sophisticated artificial intelligence models, US financial regulators told Congress on Tuesday, adding the agencies ar",
+      "date": "2026-12-16T17:07:56.000Z",
+      "summary": "Outside of Florida, property insurance rates for Heritage insurance companies will continue to climb about as much as claims inflation—perhaps 4% to 8% in coming years. But Florida",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business",
+        "rates"
+      ]
+    },
+    {
+      "title": "Better strikes deal to sell Birmingham Bank to B Singh Capital",
+      "link": "https://www.housingwire.com/articles/better-2-0-birmingham-bank-sale/",
+      "source": "HousingWire",
+      "date": "2026-12-16T16:27:21.000Z",
+      "summary": "Deal is expected to close in Q1 2027 and values the UK unit near £56 million as of Sept. 30",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Credeq Syndicate 1998 Gets Nod From Lloyd’s to Begin Underwriting in January",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/16/896130.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-16T15:53:57.000Z",
+      "summary": "Credeq Syndicate 1998 has received permission to underwrite from Lloyd’s, commencing underwriting from Jan. 1, 2027. The syndicate’s underwriting plan will focus on credit risk ins",
       "tags": [
         "insurance",
         "homeowners",
@@ -38,11 +109,11 @@
       ]
     },
     {
-      "title": "Element Risk Reports Acquisition of Virginia’s Garlow Insurance Agency",
-      "link": "https://www.insurancejournal.com/news/east/2026/12/16/895929.htm",
+      "title": "AM Best: US P/C Unwriting Profit up 32% After 9 Months 2026",
+      "link": "https://www.insurancejournal.com/news/national/2026/12/16/896119.htm",
       "source": "Insurance Journal",
-      "date": "2026-12-16T06:00:13.000Z",
-      "summary": "Element Risk reports that it acquired Garlow Insurance Agency, an independent insurance agency in Chesapeake, Virginia, on August 5, 2026. Garlow Insurance Agency, led by Don Garlo",
+      "date": "2026-12-16T15:37:27.000Z",
+      "summary": "AM Best said the net underwriting gain for the U.S. property/casualty industry after nine months of 2026 stood at $46.5 billion, about 32% more than the same period the year prior.",
       "tags": [
         "insurance",
         "homeowners",
@@ -50,14 +121,25 @@
       ]
     },
     {
-      "title": "California Targets Brokers in Fight Against Secret Home Listings",
-      "link": "https://www.insurancejournal.com/news/west/2026/12/16/895807.htm",
+      "title": "Flooding Shuts Down Central Florida Zoo as More Rainfall Pounds State",
+      "link": "https://www.insurancejournal.com/news/southeast/2026/12/16/896116.htm",
       "source": "Insurance Journal",
-      "date": "2026-12-16T06:00:12.000Z",
-      "summary": "California warned real estate agents that they could lose their licenses if they steer homeowners toward private listings so their brokerages can collect more in commissions. The C",
+      "date": "2026-12-16T14:48:17.000Z",
+      "summary": "Heavy rains forced a zoo in central Florida to close temporarily during its busiest season as more flooding hit south and central parts of the state this week. Much of the Central ",
       "tags": [
         "insurance",
         "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
+      "link": "https://www.cnbc.com/2026/12/16/wall-street-stocks-by-analyst-calls-like-nvidia.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-16T13:45:03.000Z",
+      "summary": "Here are Wednesday's biggest calls on Wall Street.",
+      "tags": [
+        "rates",
         "business"
       ]
     },
@@ -74,71 +156,12 @@
       ]
     },
     {
-      "title": "Allstate Says It Suffered AI-Driven Cyberattack in November",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/15/895995.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-15T22:53:08.000Z",
-      "summary": "Allstate Corp. said it suffered what it believes was an artificial intelligence-driven cyberattack last month – and the full scope and impact are not yet known. According to a fili",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Investors can pick up extra yield in a 'quintessential' tax-free bond",
-      "link": "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-15T21:14:32.000Z",
-      "summary": "These investment-grade municipal bonds are backed by stable revenue and offer solid yields, according to Nuveen.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "El Niño bodes winter risk for homebuilders, from floods to delays",
-      "link": "https://www.housingwire.com/articles/el-nino-storm-risk-builders/",
-      "source": "HousingWire",
-      "date": "2026-12-15T20:39:57.000Z",
-      "summary": "Record strength odds fell to 1 in 4 for Nov to Jan, yet NOAA still puts strong El Niño odds above 81% through March",
-      "tags": [
-        "homeowners",
-        "rates",
-        "insurance"
-      ]
-    },
-    {
       "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
       "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
       "source": "CNBC Finance",
       "date": "2026-12-15T20:34:26.000Z",
       "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
       "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-      "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-15T20:10:10.000Z",
-      "summary": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
-      "tags": [
-        "rates",
-        "business",
-        "homeowners"
-      ]
-    },
-    {
-      "title": "HUD opens fair lending investigation into SouthState Bank’s mortgage practices",
-      "link": "https://www.housingwire.com/articles/hud-investigation-southstate-bank/",
-      "source": "HousingWire",
-      "date": "2026-12-15T19:30:13.000Z",
-      "summary": "Probe centers on $1.5B ‘historically underserved’ lending pledge under bank’s community benefits agreement",
-      "tags": [
-        "homeowners",
         "rates",
         "business"
       ]
@@ -152,67 +175,6 @@
       "tags": [
         "rates",
         "business"
-      ]
-    },
-    {
-      "title": "Seniors aren’t prepared for family shocks, including divorce and widowhood, that threaten retirement",
-      "link": "https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/",
-      "source": "HousingWire",
-      "date": "2026-12-15T18:50:49.000Z",
-      "summary": "Boston College study finds that households rarely have dedicated savings and often rely on debt or retirement withdrawals, raising long-term risks",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Mortgage rates slip below 7.5% as non-QM grows and banks get Basel III relief",
-      "link": "https://www.housingwire.com/articles/mortgage-rates-non-qm-basel-iii/",
-      "source": "HousingWire",
-      "date": "2026-12-15T18:24:13.000Z",
-      "summary": "While applications stay stagnant, conforming rates eased slightly and bank regulations are set to change in 2028",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Principal Financial Restores Systems After Nearly Two-Week Cyber Disruption",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/15/895965.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-15T18:06:36.000Z",
-      "summary": "Principal Financial Group said on Tuesday its systems were restored and customers had regained account access, ending a nearly two-week disruption after suspicious activity forced ",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "loanDepot promotes Marissa Moore to chief mortgage officer",
-      "link": "https://www.housingwire.com/articles/loandepot-promotes-marissa-moore/",
-      "source": "HousingWire",
-      "date": "2026-12-15T18:03:30.000Z",
-      "summary": "Founding employee will align product, strategy and operations with digital and innovation leaders",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business",
-        "cre"
-      ]
-    },
-    {
-      "title": "Planet Home Lending names Ramnath Iyer CIO",
-      "link": "https://www.housingwire.com/articles/planet-ramnath-iyer-cio/",
-      "source": "HousingWire",
-      "date": "2026-12-15T17:56:35.000Z",
-      "summary": "Iyer will lead modernization, cybersecurity and AI initiatives",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business",
-        "insurance"
       ]
     },
     {
@@ -232,17 +194,6 @@
       "source": "CNBC Economy",
       "date": "2026-12-15T15:45:12.000Z",
       "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Here are Tuesday's biggest analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Tyson Foods, Broadcom & more",
-      "link": "https://www.cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-15T13:17:23.000Z",
-      "summary": "Here are Tuesday's biggest calls on Wall Street.",
       "tags": [
         "rates",
         "business"
@@ -271,11 +222,55 @@
       ]
     },
     {
-      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-      "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-      "source": "CNBC Finance",
-      "date": "2026-12-12T16:00:01.000Z",
-      "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "source": "Federal Reserve",
+      "date": "2026-12-11T16:00:00.000Z",
+      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-10T22:57:36.000Z",
+      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-10T19:51:51.000Z",
+      "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "source": "Federal Reserve",
+      "date": "2026-12-10T16:45:00.000Z",
+      "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Federal Reserve",
+      "date": "2026-12-09T19:00:00.000Z",
+      "summary": "Federal Reserve issues FOMC statement",
       "tags": [
         "rates",
         "business"
