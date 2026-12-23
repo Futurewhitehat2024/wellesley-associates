@@ -1,15 +1,211 @@
 {
-  "updated": "2026-12-22T19:56:41.397Z",
+  "updated": "2026-12-23T19:38:11.525Z",
   "items": [
     {
-      "title": "Modular housing is supposed to be cheaper. It’s complicated.",
-      "link": "https://www.housingwire.com/articles/modular-housing-was-supposed-to-be-cheaper/",
+      "title": "Ryan Serhant says an AI bubble is forming, and housing is stuck",
+      "link": "https://www.housingwire.com/articles/ai-driven-recession-serhant-14b/",
       "source": "HousingWire",
-      "date": "2026-12-22T19:37:27.000Z",
-      "summary": "Two 30-unit projects broke ground days apart, at $270,000 and $500,000 per unit",
+      "date": "2026-12-23T19:31:24.000Z",
+      "summary": "SERHANT. reports 93.8% annual volume growth in 2026, while Serhant flags $500B in AI debt issuance and rates above 7%",
       "tags": [
         "homeowners",
         "rates"
+      ]
+    },
+    {
+      "title": "New home sales tumble to lowest level since 2022 as costs weigh heavily",
+      "link": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/",
+      "source": "HousingWire",
+      "date": "2026-12-23T18:43:19.000Z",
+      "summary": "Sales drop 11% in November signals a new construction market that remains highly sensitive to mortgage rates and income constraints.",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "5 lessons the 2026 housing market taught us about using housing data",
+      "link": "https://www.housingwire.com/articles/2026-housing-market-data-lessons-2027/",
+      "source": "HousingWire",
+      "date": "2026-12-23T18:30:09.000Z",
+      "summary": "HousingWire Data reveals how seemingly contradictory market indicators can help housing professionals make better business decisions in 2027",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+      "link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-23T18:09:00.000Z",
+      "summary": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "New home sales: Is this the last stand before layoffs?",
+      "link": "https://www.housingwire.com/articles/housing-construction-recession-risk-2027/",
+      "source": "HousingWire",
+      "date": "2026-12-23T17:56:44.000Z",
+      "summary": "November 2026 new home sales fell 11.1% from October, while higher rates raise the cost of builder incentives",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
+      "link": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-23T17:38:57.000Z",
+      "summary": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as their predecessors. Analysts are watching whether stronger models will lift paid usage.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "FinCEN asks Fifth Circuit to anti-money laundering rule",
+      "link": "https://www.housingwire.com/articles/fincen-fifth-circuit-real-estate-rule/",
+      "source": "HousingWire",
+      "date": "2026-12-23T17:24:21.000Z",
+      "summary": "Treasury says the Bank Secrecy Act supports reporting on all cash deals via trusts or entities, citing 42% GTO links to suspicious activity",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Kentucky AG Adds Prosecutor for Contractor Insurance Fraud After Disasters",
+      "link": "https://www.insurancejournal.com/news/southeast/2026/12/23/897008.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-23T16:57:28.000Z",
+      "summary": "Kentucky’s attorney general has named a new prosecutor, a position enabled by a 2026 law designed to crack down on fraudulent contractors who may gin up false or exaggerated insura",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "NC Roofer Charged With Damaging Shingles. This Time, it Wasn’t a Sting Operation",
+      "link": "https://www.insurancejournal.com/news/southeast/2026/12/23/897000.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-23T16:02:26.000Z",
+      "summary": "Another roofer in North Carolina has been charged with deliberately damaging a roof, resulting in fraudulent insurance claims. David Adams Hasty, 29, of Morehead City, inspected th",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "source": "CNBC Finance",
+      "date": "2026-12-23T15:55:45.000Z",
+      "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+      "tags": [
+        "rates",
+        "business",
+        "insurance"
+      ]
+    },
+    {
+      "title": "People Moves: Ko Joins Alliant’s Employee Benefits Group to Lead Private Equity Value Creation Efforts",
+      "link": "https://www.insurancejournal.com/news/west/2026/12/23/896885.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-23T15:52:30.000Z",
+      "summary": "Jonathan Ko has joined Alliant Insurance Services as Senior Vice President within its employee benefits group. Based in Seattle, Washington, Ko will oversee value creation efforts ",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "SERHANT. expands in Baltimore and Bay Area with RealTrends ranked team",
+      "link": "https://www.housingwire.com/articles/chowdhury-bilich-join-serhant/",
+      "source": "HousingWire",
+      "date": "2026-12-23T15:25:31.000Z",
+      "summary": "Chowdhury brings $400M in career sales, Bilich brings $550M, expanding Baltimore and Bay Area coverage",
+      "tags": [
+        "homeowners",
+        "rates",
+        "insurance"
+      ]
+    },
+    {
+      "title": "A recession warning is not a stop sign for real estate agents in 2027",
+      "link": "https://www.housingwire.com/articles/slow-market-2027-agents/",
+      "source": "HousingWire",
+      "date": "2026-12-23T15:24:03.000Z",
+      "summary": "Economists debate the recession label, while distressed sales were 3% of November transactions, according to NAR",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-23T15:16:06.000Z",
+      "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "GTCR Nears Deal to Acquire Applied Systems, Sources Say",
+      "link": "https://www.insurancejournal.com/news/national/2026/12/23/896969.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-23T13:34:17.000Z",
+      "summary": "Private equity firm GTCR is nearing a deal to acquire privately held insurance-software provider Applied Systems from Hellman & Friedman, according to people familiar with the matt",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind Wave of Cyberattacks",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/23/896953.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-23T12:14:48.000Z",
+      "summary": "Data breaches targeting dozens of Australian businesses and institutions this month were orchestrated by criminal syndicates overseas, rather than by state actors, cybersecurity of",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-23T05:07:39.000Z",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-23T00:08:45.000Z",
+      "summary": "The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.",
+      "tags": [
+        "rates",
+        "business"
       ]
     },
     {
@@ -21,145 +217,6 @@
       "tags": [
         "rates",
         "business"
-      ]
-    },
-    {
-      "title": "People Moves: Alliant Adds East to Midwest Benefits Team",
-      "link": "https://www.insurancejournal.com/news/midwest/2026/12/22/896863.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-22T17:20:29.000Z",
-      "summary": "Alliant Insurance Services has added Katie East to the company as senior vice president within its employee benefits group. The Chicago-based consultant will partner with a diverse",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Inszone Acquires Oklahoma’s Thrive Insurance",
-      "link": "https://www.insurancejournal.com/news/southcentral/2026/12/22/896857.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-22T17:12:24.000Z",
-      "summary": "Inszone Insurance Services has acquired Thrive Insurance, expanding its Oklahoma presence with a personal lines agency and adds a specialized national practice serving large real e",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Insurance Execs in SC Ask Court to Block Release of Compensation Information",
-      "link": "https://www.insurancejournal.com/news/southeast/2026/12/22/896841.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-22T16:46:41.000Z",
-      "summary": "A group of health insurance leaders, fearing security risks, have asked a South Carolina court to block state regulators from releasing their compensation amounts and identifying i",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "AT&T Agrees to $75M Cybersecurity Investment in Deal With FCC",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/22/896834.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-22T16:45:15.000Z",
-      "summary": "The Federal Communications Commission said it ended an investigation into AT&T’s 2024 data breach with a promise that the company will invest in cybersecurity and data security enh",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Chubb to Acquire Top Privately Held Central American Insurer for $1.2 Billion",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/22/896814.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-22T15:52:59.000Z",
-      "summary": "Chubb Ltd. announced a definitive agreement to acquire ASSA Compañía Tenedora, S.A. (ASSA Seguros), the insurance business of Grupo ASSA for approximately $1.2 billion in cash. The",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Mortgage affordability improved slightly in November, MBA says",
-      "link": "https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/",
-      "source": "HousingWire",
-      "date": "2026-12-22T14:59:03.000Z",
-      "summary": "National median mortgage payment for purchase applicants fell 0.9% to $2,216 in November",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
-      "link": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-22T14:08:12.000Z",
-      "summary": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.",
-      "tags": [
-        "rates",
-        "business",
-        "insurance"
-      ]
-    },
-    {
-      "title": "The seller is stuck, the buyer is scared, use this buydown pitch",
-      "link": "https://www.housingwire.com/articles/mortgage-buydown-agent-script/",
-      "source": "HousingWire",
-      "date": "2026-12-22T14:00:00.000Z",
-      "summary": "The piece cites NAR sales at the slowest pace since 2010 and Freddie Mac rates near 7.28% as payments stall deals",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Markets/Coverages: London Broker Miller Launches Cross-Class Follow Facility",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/22/896778.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-22T13:47:13.000Z",
-      "summary": "Miller, the independent specialist re/insurance broker, announce the launch of Xcelerate, a new facility within the London market that aims to provide flexible fast-follow capacity",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
-      "link": "https://www.cnbc.com/2026/12/22/big-tuesday-analyst-calls-on-wall-street-like-anthropic.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-22T13:37:40.000Z",
-      "summary": "Here are the biggest calls on Wall Street on Tuesday.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Mortgage M&A heads into a buyer’s market in 2027",
-      "link": "https://www.housingwire.com/articles/mortgage-ma-outlook-2027/",
-      "source": "HousingWire",
-      "date": "2026-12-22T13:00:00.000Z",
-      "summary": "Experts expect consolidation to continue in 2027 if rates remain elevated",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Who pays for the dirt when home sales slow? Horton, Pulte, Lennar",
-      "link": "https://www.housingwire.com/articles/homebuilder-land-strategies/",
-      "source": "HousingWire",
-      "date": "2026-12-22T12:05:47.000Z",
-      "summary": "Lot ownership ranges from about 45% at Pulte to under 3% at Lennar, shifting land risk and fees",
-      "tags": [
-        "homeowners",
-        "rates"
       ]
     },
     {
@@ -187,45 +244,11 @@
       ]
     },
     {
-      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
-      "link": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-21T23:33:10.000Z",
-      "summary": "The S&P 500 closed higher for a fourth straight session on Monday as the tech sector extended its winning run.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Mortgage credit report costs to rise about 15% in 2027",
-      "link": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
-      "source": "HousingWire",
-      "date": "2026-12-21T23:00:00.000Z",
-      "summary": "It comes amid regulatory changes and subdued origination market",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business"
-      ]
-    },
-    {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until it",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "source": "Federal Reserve",
       "date": "2026-12-21T21:00:00.000Z",
       "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until it",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-      "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-21T18:27:13.000Z",
-      "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
       "tags": [
         "rates",
         "business"
@@ -248,28 +271,6 @@
       "source": "CNBC Finance",
       "date": "2026-12-18T17:11:02.000Z",
       "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC Economy",
-      "date": "2026-12-18T03:58:03.000Z",
-      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "source": "Federal Reserve",
-      "date": "2026-12-17T20:30:00.000Z",
-      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "tags": [
         "rates",
         "business"
