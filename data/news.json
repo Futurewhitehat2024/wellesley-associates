@@ -1,6 +1,52 @@
 {
-  "updated": "2026-12-23T19:38:11.525Z",
+  "updated": "2026-12-24T19:34:19.330Z",
   "items": [
+    {
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "source": "CNBC Finance",
+      "date": "2026-12-24T16:34:28.000Z",
+      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "tags": [
+        "rates",
+        "business",
+        "insurance"
+      ]
+    },
+    {
+      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+      "link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-23T23:31:24.000Z",
+      "summary": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "KB Home reins in land and overhead ahead of 2027 headwinds",
+      "link": "https://www.housingwire.com/articles/kb-home-land-overhead-2027/",
+      "source": "HousingWire",
+      "date": "2026-12-23T21:55:01.000Z",
+      "summary": "FY 2026 net income fell to $191.5 million as the builder resized overhead and prioritized options over land banking",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Why Florida is suing Keyes and eXp over a Miami condo rental denial",
+      "link": "https://www.housingwire.com/articles/florida-ag-sues-keyes-exp/",
+      "source": "HousingWire",
+      "date": "2026-12-23T21:00:28.000Z",
+      "summary": "Lawsuit alleges Forewarn data on sealed New York charges was used as a pretext to discriminate against a Black applicant",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
     {
       "title": "Ryan Serhant says an AI bubble is forming, and housing is stuck",
       "link": "https://www.housingwire.com/articles/ai-driven-recession-serhant-14b/",
@@ -10,6 +56,17 @@
       "tags": [
         "homeowners",
         "rates"
+      ]
+    },
+    {
+      "title": "Why the S&P 500 and Nvidia could be headed for new lows",
+      "link": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-23T19:00:01.000Z",
+      "summary": "Recent rallies in the S&P 500 and Nvidia could be short-lived, with further downside ahead in early 2027, says investor Todd Gordon.",
+      "tags": [
+        "rates",
+        "business"
       ]
     },
     {
@@ -35,17 +92,6 @@
       ]
     },
     {
-      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
-      "link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-23T18:09:00.000Z",
-      "summary": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
       "title": "New home sales: Is this the last stand before layoffs?",
       "link": "https://www.housingwire.com/articles/housing-construction-recession-risk-2027/",
       "source": "HousingWire",
@@ -68,7 +114,7 @@
       ]
     },
     {
-      "title": "FinCEN asks Fifth Circuit to anti-money laundering rule",
+      "title": "FinCEN asks Fifth Circuit to revive anti-money laundering rule",
       "link": "https://www.housingwire.com/articles/fincen-fifth-circuit-real-estate-rule/",
       "source": "HousingWire",
       "date": "2026-12-23T17:24:21.000Z",
@@ -104,18 +150,6 @@
       ]
     },
     {
-      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-      "source": "CNBC Finance",
-      "date": "2026-12-23T15:55:45.000Z",
-      "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-      "tags": [
-        "rates",
-        "business",
-        "insurance"
-      ]
-    },
-    {
       "title": "People Moves: Ko Joins Alliant’s Employee Benefits Group to Lead Private Equity Value Creation Efforts",
       "link": "https://www.insurancejournal.com/news/west/2026/12/23/896885.htm",
       "source": "Insurance Journal",
@@ -124,30 +158,6 @@
       "tags": [
         "insurance",
         "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "SERHANT. expands in Baltimore and Bay Area with RealTrends ranked team",
-      "link": "https://www.housingwire.com/articles/chowdhury-bilich-join-serhant/",
-      "source": "HousingWire",
-      "date": "2026-12-23T15:25:31.000Z",
-      "summary": "Chowdhury brings $400M in career sales, Bilich brings $550M, expanding Baltimore and Bay Area coverage",
-      "tags": [
-        "homeowners",
-        "rates",
-        "insurance"
-      ]
-    },
-    {
-      "title": "A recession warning is not a stop sign for real estate agents in 2027",
-      "link": "https://www.housingwire.com/articles/slow-market-2027-agents/",
-      "source": "HousingWire",
-      "date": "2026-12-23T15:24:03.000Z",
-      "summary": "Economists debate the recession label, while distressed sales were 3% of November transactions, according to NAR",
-      "tags": [
-        "homeowners",
-        "rates",
         "business"
       ]
     },
@@ -192,28 +202,6 @@
       "source": "CNBC Economy",
       "date": "2026-12-23T05:07:39.000Z",
       "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
-      "link": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-23T00:08:45.000Z",
-      "summary": "The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-22T18:06:17.000Z",
-      "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty.",
       "tags": [
         "rates",
         "business"
@@ -271,6 +259,17 @@
       "source": "CNBC Finance",
       "date": "2026-12-18T17:11:02.000Z",
       "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-18T03:58:03.000Z",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
       "tags": [
         "rates",
         "business"
