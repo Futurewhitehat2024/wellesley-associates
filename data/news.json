@@ -1,27 +1,155 @@
 {
-  "updated": "2026-12-28T23:25:14.397Z",
+  "updated": "2026-12-29T20:50:48.835Z",
   "items": [
     {
-      "title": "The mortgage rate lockdown premise now looks even more suspicious",
-      "link": "https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/",
+      "title": "Who’s the real estate brokerage boss: You or your AI?",
+      "link": "https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/",
       "source": "HousingWire",
-      "date": "2026-12-28T22:45:09.000Z",
-      "summary": "There are no more people with 6% + rates than those with 3%-4% rates",
+      "date": "2026-12-29T20:27:43.000Z",
+      "summary": "The column flags listing photo edits, fair housing exposure, and data access controls as near-term issues for brokerages",
       "tags": [
         "homeowners",
         "rates"
       ]
     },
     {
-      "title": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/28/897215.htm",
+      "title": "Reverse Mastermind Summit returns in 2027 as industry seeks a better sales blueprint",
+      "link": "https://www.housingwire.com/articles/reverse-mastermind-summit-2027/",
+      "source": "HousingWire",
+      "date": "2026-12-29T19:58:37.000Z",
+      "summary": "The May event in Tennessee is viewed as a path for better reverse lending distribution across the mortgage industry",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Mortgage rates hold near 7.5% as housing affordability hits 3-year low",
+      "link": "https://www.housingwire.com/articles/mortgage-rates-affordability-low/",
+      "source": "HousingWire",
+      "date": "2026-12-29T17:56:47.000Z",
+      "summary": "First American and HousingWire Data found that home price declines correlate to higher inventory levels in some major metros",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Man Jailed for Hurricane Michael Roof Scams Arrested Again in North Carolina",
+      "link": "https://www.insurancejournal.com/news/southeast/2026/12/29/897367.htm",
       "source": "Insurance Journal",
-      "date": "2026-12-28T18:09:46.000Z",
-      "summary": "Nexi SpA said a cyber incident it disclosed earlier this week affected a limited number of transactions and customers, as the Italian payments group sought to reassure clients over",
+      "date": "2026-12-29T17:46:18.000Z",
+      "summary": "A roofer who served prison time for scamming Florida homeowners out of thousands of dollars was at it again—this time in North Carolina, law enforcement officials and court records",
       "tags": [
         "insurance",
         "homeowners",
         "business"
+      ]
+    },
+    {
+      "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
+      "link": "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-29T17:01:54.000Z",
+      "summary": "Analog transactions, records and devices are suddenly back in vogue.",
+      "tags": [
+        "rates",
+        "business",
+        "insurance"
+      ]
+    },
+    {
+      "title": "Inszone Acquires Quote Texas Insurance",
+      "link": "https://www.insurancejournal.com/news/southcentral/2026/12/29/897349.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-29T17:00:45.000Z",
+      "summary": "Inszone Insurance Services has acquired Quote Texas Insurance, Inc, an with a deep specialization in commercial insurance for contractors. Founded in 2001 by Shane Hudson and Johnn",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "For a Price, War Coverage Available for Florida Properties Fearing Cuba Retaliation",
+      "link": "https://www.insurancejournal.com/news/southeast/2026/12/29/897329.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-29T16:46:08.000Z",
+      "summary": "Reports differ on whether Cuba’s government will respond to the US airstrikes this week. Given the availability of low-cost drones, and the widespread use of unmanned aerial system",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Singapore’s Top Private Hospitals Restrict Online Access as Cyberattacks Mount",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/29/897323.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-29T16:33:31.000Z",
+      "summary": "Singapore’s largest private healthcare operator IHH Healthcare temporarily restricted access to some websites and certain interactive features after a cyber breach. IHH said on Tue",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "ARIVE cleanup error deleted borrower documents with no recovery possible",
+      "link": "https://www.housingwire.com/articles/arive-cleanup-error-documents/",
+      "source": "HousingWire",
+      "date": "2026-12-29T15:37:31.000Z",
+      "summary": "Affected files include sensitive borrower information including tax returns, bank statements, pay stubs and signed disclosures",
+      "tags": [
+        "homeowners",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "US Strikes on Cuba Raise Insurance Risks Across Caribbean",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/29/897291.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-29T15:30:39.000Z",
+      "summary": "The U.S. military strikes on Cuba on Dec. 28, 2026 are raising concerns about potential disruptions to Caribbean shipping, aviation and trade, which could create new underwriting r",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
+      "link": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-29T13:40:11.000Z",
+      "summary": "BTIG blamed weaker cryptocurrency prices and a recent security incident involving corporate funds for its reduced share price forecast.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+      "link": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-29T11:42:01.000Z",
+      "summary": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "America’s housing affordability crisis: What’s pricing buyers out—and what it will take to close the gap",
+      "link": "https://www.housingwire.com/articles/housing-affordability-gap-income/",
+      "source": "HousingWire",
+      "date": "2026-12-29T08:00:00.000Z",
+      "summary": "Income sets the budget, the home price minus the down payment determines how much a buyer needs to borrow, and the mortgage rate affects the monthly payment",
+      "tags": [
+        "homeowners",
+        "rates"
       ]
     },
     {
@@ -47,54 +175,6 @@
       ]
     },
     {
-      "title": "Inszone Acquires Michigan’s Domitrovich Insurance",
-      "link": "https://www.insurancejournal.com/news/midwest/2026/12/28/897209.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-28T16:58:42.000Z",
-      "summary": "Inszone Insurance Services has acquired Domitrovich Insurance, which serves Ontonagon, Michigan and the surrounding communities. This acquisition expands Inszone’s Michigan presenc",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "People Moves: Arch Insurance North America Appoints Olsen Head of Surety",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/28/896997.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-28T16:51:05.000Z",
-      "summary": "Matthew (Matt) Olsen will join Arch Insurance North America as executive vice president, head of surety, effective January 4, 2027. Olsen will oversee Arch’s surety business, inclu",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "MGAs Don’t Have a Talent Problem. They Have an Attention Problem.",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/28/897199.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-28T16:16:09.000Z",
-      "summary": "MGAs are the fastest technology adopters in the property/casualty insurance ecosystem. They don’t have the luxury of three-year implementation cycles or committee-driven roadmaps. ",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/28/897184.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-28T16:07:40.000Z",
-      "summary": "Indian banks and financial firms are seeking to enhance cyber insurance coverage against potential losses as a global wave of hacks increases the risk of disruption and data leaks,",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
       "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
       "link": "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html",
       "source": "CNBC Markets",
@@ -102,29 +182,6 @@
       "summary": "Josh Brown and Sean Russo revisit Marriott and Airbnb, comparing earnings, chart momentum and the stock levels they’re watching heading into 2027.",
       "tags": [
         "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "2 foreclosure metrics that will shape home price risk in 2027",
-      "link": "https://www.housingwire.com/articles/foreclosure-starts-2027/",
-      "source": "HousingWire",
-      "date": "2026-12-28T15:50:25.000Z",
-      "summary": "MBA shows 0.71% foreclosure inventory vs 4.47% in Q3 2009, equity and time in foreclosure are the swing factors",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "Flooding Hits South Georgia as Storm Front Sends Rivers to New Levels",
-      "link": "https://www.insurancejournal.com/news/southeast/2026/12/28/897175.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-28T15:39:26.000Z",
-      "summary": "Georgia Gov. Brian Kemp declared a state of emergency and hundreds of residents were evacuated as the Satilla River reached record flood levels and two dams failed in southeastern ",
-      "tags": [
-        "insurance",
-        "homeowners",
         "business"
       ]
     },
@@ -160,17 +217,6 @@
         "rates",
         "business",
         "insurance"
-      ]
-    },
-    {
-      "title": "Why the S&P 500 and Nvidia could be headed for new lows",
-      "link": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-23T19:00:01.000Z",
-      "summary": "Recent rallies in the S&P 500 and Nvidia could be short-lived, with further downside ahead in early 2027, says investor Todd Gordon.",
-      "tags": [
-        "rates",
-        "business"
       ]
     },
     {
@@ -220,55 +266,11 @@
       ]
     },
     {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "source": "CNBC Finance",
-      "date": "2026-12-18T19:54:20.000Z",
-      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
       "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
       "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
       "source": "CNBC Finance",
       "date": "2026-12-18T17:11:02.000Z",
       "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC Economy",
-      "date": "2026-12-18T03:58:03.000Z",
-      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "source": "Federal Reserve",
-      "date": "2026-12-17T20:30:00.000Z",
-      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "source": "Federal Reserve",
-      "date": "2026-12-17T16:00:00.000Z",
-      "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "tags": [
         "rates",
         "business"
