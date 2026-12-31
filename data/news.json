@@ -1,49 +1,164 @@
 {
-  "updated": "2026-12-29T20:50:48.835Z",
+  "updated": "2026-12-31T20:35:26.017Z",
   "items": [
     {
-      "title": "Who’s the real estate brokerage boss: You or your AI?",
-      "link": "https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/",
+      "title": "Virginia Governor Declares State of Emergency Over Escalating Cyberattacks",
+      "link": "https://www.insurancejournal.com/news/east/2026/12/31/897669.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-31T17:07:36.000Z",
+      "summary": "Virginia Governor Abigail Spanberger today signed Executive Order 27 declaring a state of emergency in response to escalating cyber threats and ongoing cyberattacks affecting state",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Inszone Acquires Arkansas’ Boone-Ritter",
+      "link": "https://www.insurancejournal.com/news/southcentral/2026/12/31/897676.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-31T17:06:26.000Z",
+      "summary": "Inszone Insurance Services has acquired Boone-Ritter Insurance Service Company of Springdale, Arkansas. This acquisition expands Inszone’s Arkansas presence with a mid-market comme",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "January Renewals Mark Return of a Reinsurance Buyers’ Market",
+      "link": "https://www.insurancejournal.com/news/international/2026/12/31/897659.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-31T16:48:51.000Z",
+      "summary": "“Cedents entered the January 1 renewal season in the strongest negotiating position in several cycles,” says Marsh Re, while Aon describes the renewals as “a buyers’ market.” Galla",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "Californians Turn to Disaster Apps to Navigate Flooding",
+      "link": "https://www.insurancejournal.com/news/west/2026/12/31/897642.htm",
+      "source": "Insurance Journal",
+      "date": "2026-12-31T15:25:06.000Z",
+      "summary": "Like millions of people, Michael Wara tracks wildfire threats on an app. Now he’s also keeping tabs on flooding during a winter of record high tides in the San Francisco Bay Area w",
+      "tags": [
+        "insurance",
+        "homeowners",
+        "business"
+      ]
+    },
+    {
+      "title": "HousingWire 2027 housing market forecast: Chaotic variables contribute to market instability",
+      "link": "https://www.housingwire.com/articles/2027-housing-forecast-rates/",
       "source": "HousingWire",
-      "date": "2026-12-29T20:27:43.000Z",
-      "summary": "The column flags listing photo edits, fair housing exposure, and data access controls as near-term issues for brokerages",
+      "date": "2026-12-31T11:00:00.000Z",
+      "summary": "Outlook calls for mortgage rates between 6.65% and 7.75% amid Fed inflation concerns",
       "tags": [
         "homeowners",
         "rates"
       ]
     },
     {
-      "title": "Reverse Mastermind Summit returns in 2027 as industry seeks a better sales blueprint",
-      "link": "https://www.housingwire.com/articles/reverse-mastermind-summit-2027/",
+      "title": "When standing inventory puts the next start on hold",
+      "link": "https://www.housingwire.com/articles/standing-inventory-management-builders/",
       "source": "HousingWire",
-      "date": "2026-12-29T19:58:37.000Z",
-      "summary": "The May event in Tennessee is viewed as a path for better reverse lending distribution across the mortgage industry",
+      "date": "2026-12-31T08:00:00.000Z",
+      "summary": "New Home Star’s Keith McKinney on how builders can spot homes at risk of sitting and make better pricing, marketing and sales decisions",
       "tags": [
         "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Why mortgage AI needs a better way to check its work",
+      "link": "https://www.housingwire.com/articles/mortgage-ai-work-validation/",
+      "source": "HousingWire",
+      "date": "2026-12-31T08:00:00.000Z",
+      "summary": "The column points to machine-checked math and argues mortgages need fast, unambiguous feedback loops",
+      "tags": [
+        "homeowners",
+        "rates"
+      ]
+    },
+    {
+      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-30T22:42:23.000Z",
+      "summary": "The S&P 500 fell for a third straight session Wednesday, turning negative for December and careening toward its fourth consecutive losing month.",
+      "tags": [
         "rates",
         "business"
       ]
     },
     {
-      "title": "Mortgage rates hold near 7.5% as housing affordability hits 3-year low",
-      "link": "https://www.housingwire.com/articles/mortgage-rates-affordability-low/",
+      "title": "Which private homebuilders could still attract M&A in 2027?",
+      "link": "https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/",
       "source": "HousingWire",
-      "date": "2026-12-29T17:56:47.000Z",
-      "summary": "First American and HousingWire Data found that home price declines correlate to higher inventory levels in some major metros",
+      "date": "2026-12-30T21:48:35.000Z",
+      "summary": "Acres data ranks 30 private builders by lots, yield, concentration, and ownership as buyers weigh valuation risk",
       "tags": [
         "homeowners",
         "rates"
       ]
     },
     {
-      "title": "Man Jailed for Hurricane Michael Roof Scams Arrested Again in North Carolina",
-      "link": "https://www.insurancejournal.com/news/southeast/2026/12/29/897367.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-29T17:46:18.000Z",
-      "summary": "A roofer who served prison time for scamming Florida homeowners out of thousands of dollars was at it again—this time in North Carolina, law enforcement officials and court records",
+      "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
+      "link": "https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html",
+      "source": "CNBC Markets",
+      "date": "2026-12-30T20:26:14.000Z",
+      "summary": "In mid-September, the strategist raised her S&P 500 forecast to 7,400, almost exactly where the index closed (7,393.4) on Dec. 29.",
       "tags": [
-        "insurance",
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "source": "CNBC Finance",
+      "date": "2026-12-30T19:47:49.000Z",
+      "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "source": "CNBC Finance",
+      "date": "2026-12-30T19:43:41.000Z",
+      "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "bevri.ai launches AI-enabled loan origination system",
+      "link": "https://www.housingwire.com/articles/bevri-ai-los-launch/",
+      "source": "HousingWire",
+      "date": "2026-12-30T14:00:00.000Z",
+      "summary": "Platform has been in ‘soft launch’ mode since August, with 4,000 loan officers actively using it",
+      "tags": [
         "homeowners",
+        "rates",
+        "business",
+        "cre"
+      ]
+    },
+    {
+      "title": "Consolidation, policy and margins will be the 2027 mortgage story",
+      "link": "https://www.housingwire.com/articles/2027-mortgage-consolidation/",
+      "source": "HousingWire",
+      "date": "2026-12-30T12:00:00.000Z",
+      "summary": "HousingWire traffic in 2026 showed sustained focus on M&A, GSE policy, credit scores and profitability pressure",
+      "tags": [
+        "homeowners",
+        "rates",
         "business"
       ]
     },
@@ -60,66 +175,6 @@
       ]
     },
     {
-      "title": "Inszone Acquires Quote Texas Insurance",
-      "link": "https://www.insurancejournal.com/news/southcentral/2026/12/29/897349.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-29T17:00:45.000Z",
-      "summary": "Inszone Insurance Services has acquired Quote Texas Insurance, Inc, an with a deep specialization in commercial insurance for contractors. Founded in 2001 by Shane Hudson and Johnn",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "For a Price, War Coverage Available for Florida Properties Fearing Cuba Retaliation",
-      "link": "https://www.insurancejournal.com/news/southeast/2026/12/29/897329.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-29T16:46:08.000Z",
-      "summary": "Reports differ on whether Cuba’s government will respond to the US airstrikes this week. Given the availability of low-cost drones, and the widespread use of unmanned aerial system",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "Singapore’s Top Private Hospitals Restrict Online Access as Cyberattacks Mount",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/29/897323.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-29T16:33:31.000Z",
-      "summary": "Singapore’s largest private healthcare operator IHH Healthcare temporarily restricted access to some websites and certain interactive features after a cyber breach. IHH said on Tue",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
-      "title": "ARIVE cleanup error deleted borrower documents with no recovery possible",
-      "link": "https://www.housingwire.com/articles/arive-cleanup-error-documents/",
-      "source": "HousingWire",
-      "date": "2026-12-29T15:37:31.000Z",
-      "summary": "Affected files include sensitive borrower information including tax returns, bank statements, pay stubs and signed disclosures",
-      "tags": [
-        "homeowners",
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "US Strikes on Cuba Raise Insurance Risks Across Caribbean",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/29/897291.htm",
-      "source": "Insurance Journal",
-      "date": "2026-12-29T15:30:39.000Z",
-      "summary": "The U.S. military strikes on Cuba on Dec. 28, 2026 are raising concerns about potential disruptions to Caribbean shipping, aviation and trade, which could create new underwriting r",
-      "tags": [
-        "insurance",
-        "homeowners",
-        "business"
-      ]
-    },
-    {
       "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
       "link": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
       "source": "CNBC Markets",
@@ -131,55 +186,11 @@
       ]
     },
     {
-      "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
-      "link": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-29T11:42:01.000Z",
-      "summary": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "America’s housing affordability crisis: What’s pricing buyers out—and what it will take to close the gap",
-      "link": "https://www.housingwire.com/articles/housing-affordability-gap-income/",
-      "source": "HousingWire",
-      "date": "2026-12-29T08:00:00.000Z",
-      "summary": "Income sets the budget, the home price minus the down payment determines how much a buyer needs to borrow, and the mortgage rate affects the monthly payment",
-      "tags": [
-        "homeowners",
-        "rates"
-      ]
-    },
-    {
-      "title": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
-      "link": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-28T18:04:48.000Z",
-      "summary": "SS&C Technologies has shed roughly 6% in 2026, but the stock could soon rebound, according to Bank of America.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
       "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
       "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
       "source": "CNBC Finance",
       "date": "2026-12-28T17:31:11.000Z",
       "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
-      "link": "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-28T16:00:01.000Z",
-      "summary": "Josh Brown and Sean Russo revisit Marriott and Airbnb, comparing earnings, chart momentum and the stock levels they’re watching heading into 2027.",
       "tags": [
         "rates",
         "business"
@@ -260,17 +271,6 @@
       "source": "Federal Reserve",
       "date": "2026-12-21T21:00:00.000Z",
       "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until it",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC Finance",
-      "date": "2026-12-18T17:11:02.000Z",
-      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
       "tags": [
         "rates",
         "business"
