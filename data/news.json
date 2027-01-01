@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:35:26.017Z",
+  "updated": "2027-01-01T20:54:46.186Z",
   "items": [
     {
       "title": "Virginia Governor Declares State of Emergency Over Escalating Cyberattacks",
@@ -175,17 +175,6 @@
       ]
     },
     {
-      "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
-      "link": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
-      "source": "CNBC Markets",
-      "date": "2026-12-29T13:40:11.000Z",
-      "summary": "BTIG blamed weaker cryptocurrency prices and a recent security incident involving corporate funds for its reduced share price forecast.",
-      "tags": [
-        "rates",
-        "business"
-      ]
-    },
-    {
       "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
       "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
       "source": "CNBC Finance",
@@ -271,6 +260,17 @@
       "source": "Federal Reserve",
       "date": "2026-12-21T21:00:00.000Z",
       "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until it",
+      "tags": [
+        "rates",
+        "business"
+      ]
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "source": "CNBC Economy",
+      "date": "2026-12-18T03:58:03.000Z",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
       "tags": [
         "rates",
         "business"
